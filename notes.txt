@@ -1,0 +1,10 @@
+ what is an LLM Engineer?
+An LLM Engineer is a technology professional who builds, integrates, evaluates and deploys applications powered by Large Language Models.
+
+
+what is LLM?
+A Large Language Model is an AI model trained on large amounts of text and other data to understand and generate human-like language.
+
+
+source for llm engineer roadmap
+https://santoshhariharan.com/llm-engineer-roadmap/

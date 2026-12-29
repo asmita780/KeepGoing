@@ -1,0 +1,3777 @@
+Total number of chunks: 273
+Chunk content: ...............
+
+Accounting Fundamentals and Concepts relating to Final Accounts 
+ 
+ 
+ 
+Meaning of Accounting 
+In 1941, The American Institute of Certified Public Accountants (AICPA) had defined 
+accounting as the art of recording, classifying, and summarizing in a significant manner and in 
+terms of money, transactions and events which are, in part at least, of financial character, and 
+interpreting the results thereof’. With greater economic development resulting in changing role 
+of accounting, its scope, bec
+*****************************************
+
+ng in changing role 
+of accounting, its scope, became broader. In 1966, the American Accounting Association (AAA) 
+defined accounting as ‘the process of identifying, measuring and communicating economic 
+information to permit informed judgments and decisions by users of information’. 
+Branches of Accounting 
+The economic development and technological advancements have resulted in an increase in the 
+scale of operations and the advent of the company form of business organization. This has made 
+t
+*****************************************
+
+ny form of business organization. This has made 
+the management function more and more complex and increased the importance of accounting 
+information. This gave rise to special branches of accounting. 
+1. Financial accounting : The purpose of this branch of accounting is to keep a record of all 
+financial transactions so that: 
+(a) The profit earned or loss sustained by the business during an accounting period can be 
+worked out, 
+(b) The financial position of the business as at the end of the 
+*****************************************
+
+ial position of the business as at the end of the accounting period can be 
+ascertained, and 
+(c) The financial information required by the management and other interested parties can be 
+provided. 
+2. Cost Accounting : The purpose of cost accounting is to analyze the expenditure so as to 
+ascertain the cost of various products manufactured by the firm and fix the prices. It also helps in 
+controlling the costs and providing necessary costing information to management for decision- 
+making. 
+3. 
+*****************************************
+
+ormation to management for decision- 
+making. 
+3. Management Accounting : The purpose of management accounting is to assist the 
+management in taking rational policy decisions and to evaluate the impact of its decisions and 
+actions.
+
+Objectives of Accounting 
+As an information system, the basic objective of accounting is to provide useful information to 
+the interested group of users, both external and internal. The necessary information, particularly 
+in case of external users, is provided in 
+*****************************************
+
+ularly 
+in case of external users, is provided in the form of financial statements, viz., profit and loss 
+account and balance sheet. Besides these, the management is provided with additional 
+information from time to time from the accounting records of business. Thus, the primary 
+objectives of accounting include the following- 
+Maintenance of Records of Business Transactions 
+ 
+Accounting is used for the maintenance of a systematic record of all financial transactions in 
+book of accounts. Eve
+*****************************************
+
+l financial transactions in 
+book of accounts. Even the most brilliant executive or manager cannot accurately remember the 
+numerous amount of varied transactions such as purchases, sales, receipts, payments, etc. that 
+takes place in business every day. 
+Calculation of Profit and Loss 
+ 
+The owners of business are keen to have an idea about the net results of their business operations 
+periodically, i.e. whether the business has earned profits or incurred losses. Thus, another 
+objective of acc
+*****************************************
+
+r incurred losses. Thus, another 
+objective of accounting is to ascertain the profit earned or loss sustained by a business during an 
+accounting period which can be easily workout with help of record of incomes and expenses 
+relating to the business by preparing a profit or loss account for the period. 
+Depiction of Financial Position 
+ 
+Accounting also aims at ascertaining the financial position of the business concern in the form 
+of its assets and liabilities at the end of every accounting p
+*****************************************
+
+s and liabilities at the end of every accounting period. A proper record of resources 
+owned by business organization (Assets) and claims against such resources (Liabilities) 
+facilitates the preparation of a statement known as balance sheet position statement. 
+ 
+ 
+Providing Accounting Information to its Users 
+Investors and potential investors-information on the risks and return on investment; 
+ 
+• Unions and employee groups-information on the stability, profitability and distribution of 
+weal
+*****************************************
+
+stability, profitability and distribution of 
+wealth within the business; 
+• Lenders and financial institutions-information on the creditworthiness of the company and its 
+ability to repay loans and pay interest; 
+• Suppliers and creditors-information on whether amounts owed will be repaid when due, and 
+on the continued existence of the business;
+
+• Customers-information on the continued existence of the business and thus the probability of 
+a continued supply of products, parts and after sales
+*****************************************
+
+ontinued supply of products, parts and after sales service; 
+• Government and other regulators- information on the allocation of resources and the 
+compliance to regulations; 
+• Social responsibility groups, such as environmental groups-information on the impact on 
+environment and its protection; 
+• Competitors-information on the relative strengths and weaknesses of their competition and for 
+comparative and benchmarking purposes. Whereas the above categories of users share in the 
+wealth of th
+*****************************************
+
+ove categories of users share in the 
+wealth of the company, competitors require the information mainly for strategic purposes. 
+ 
+ 
+Types of Accounts 
+ 
+ 
+Accounts are classified into following categories: 
+ 
+ 
+ Personal Account 
+ 
+Natural Personal Account 
+Artificial Personal Account 
+Representative Personal Account 
+ Real Account 
+ 
+Tangible Real Account 
+Intangible Real Account 
+ Nominal Account 
+ 
+1. Personal Account 
+As the name suggests, Personal Accounts are the ones that are related 
+*****************************************
+
+, Personal Accounts are the ones that are related with individuals, 
+companies, firms, group of associations etc. These persons could include natural persons, 
+artificial persons or representative persons. 
+ 
+a. Natural Persons 
+These accounts relate to natural persons such as Veer’s A/c, Ayan’s A/c, Karen’s A/c etc.
+
+b. Artificial Accounts 
+These accounts relate to companies and institutions such as Kapoor Pvt Ltd A/c, Booker’s Club 
+A/c etc. Thus, companies and institutions are the entities th
+*****************************************
+
+us, companies and institutions are the entities that exist in the eyes of law. 
+C. Representative Accounts 
+Accounts that are a representative of some person are called as representative accounts. These 
+include Outstanding Interest A/c, Outstanding Wages A/c, and Prepaid Expense A/c etc. 
+ 
+2. Real Account 
+ 
+Real Accounts are the ones that are related with properties, assets or possessions. These 
+properties can be both physically existing as well as non physical in nature. Thus, Real Accounts
+*****************************************
+
+ell as non physical in nature. Thus, Real Accounts 
+can be of two types: Tangible Real Accounts and Intangible Real accounts. 
+ 
+ 
+a. Tangible Real Accounts 
+Tangible Real Accounts are accounts which have physical existence. In other words, such assets 
+can be seen, felt or touched. For example Machinery A/c, Vehicle A/c, Building A/c etc 
+ 
+ 
+b. Intangible Real Accounts 
+These are the assets or possessions that do not have physical existence but can be measured in 
+terms of money. This means th
+*****************************************
+
+ can be measured in 
+terms of money. This means that such assets have some value attached to them. 
+ 
+For example, trademarks, patents, goodwill, copyrights etc. 
+ 
+ 
+3. Nominal Account 
+ 
+ 
+Nominal Accounts relate to income, expenses, losses or gains. These include Wages A/c, Salary 
+A/c, and Rent A/c etc.
+
+Golden Accounting Rules -
+
+=
+
+Basic Terms in Accounting 
+Entity – Entity means a reality that has a definite individual existence. Business entity means a 
+specifically identifiable business
+*****************************************
+
+entity means a 
+specifically identifiable business enterprise like Super Bazaar, Hire Jewelers, ITC Limited, etc. 
+An accounting system is always devised for a specific business entity (also called accounting 
+entity). 
+Transaction - An event involving some value between two or more entities. It can be a purchase 
+of goods, receipt of money, payment to a creditor, incurring expenses, etc. It can be a cash 
+transaction or a credit transaction. 
+Assets -Assets are economic resources of an enterpri
+*****************************************
+
+sets -Assets are economic resources of an enterprise that can be usefully expressed in 
+monetary terms. Assets are items of value used by the business in its operations. For example, 
+Super Bazaar owns a fleet of trucks, which is used by it for delivering foodstuffs; the trucks, 
+thus, provide economic benefit to the enterprise. 
+Classification of Assets: Convertibility 
+ 
+If assets are classified based on their convertibility into cash, assets are classified as 
+either current assets or fixed a
+*****************************************
+
+re classified as 
+either current assets or fixed assets. An alternative expression of this concept is short-term vs. 
+long-term assets. 
+ 
+1. Current Assets 
+ 
+Current assets are assets that can be easily converted into cash and cash equivalents (typically 
+within a year). Current assets are also termed liquid assets and examples of such are: 
+ 
+ Cash 
+ Cash equivalents 
+ Short-term deposits 
+ Accounts receivables 
+ Inventory 
+ Marketable securities 
+ Office supplies 
+ 
+2. Fixed or Non-Cu
+*****************************************
+
+ecurities 
+ Office supplies 
+ 
+2. Fixed or Non-Current Assets 
+ 
+Non-current assets are assets that cannot be easily and readily converted into cash and cash 
+equivalents. Non-current assets are also termed fixed assets, long-term assets, or hard assets. 
+Examples of non-current or fixed assets include:
+
+ Land 
+ Building 
+ Machinery 
+ Equipment 
+ Patents 
+ Trademarks 
+ 
+Classification of Assets: Physical Existence 
+ 
+If assets are classified based on their physical existence, assets are c
+*****************************************
+
+ed based on their physical existence, assets are classified as either tangible 
+assets or intangible assets. 
+ 
+1. Tangible Assets 
+ 
+Tangible assets are assets with physical existence (we can touch, feel, and see them). Examples 
+of tangible assets include: 
+ 
+ Land 
+ Building 
+ Machinery 
+ Equipment 
+ Cash 
+ Office supplies 
+ Inventory 
+ Marketable securities 
+ 
+2. Intangible Assets 
+ 
+Intangible assets are assets that lack physical existence. Examples of intangible assets include: 
+ 
+
+*****************************************
+
+stence. Examples of intangible assets include: 
+ 
+ Goodwill 
+ Patents 
+ Brand 
+ Copyrights 
+ Trademarks 
+ Trade secrets 
+ Licenses and permit 
+ 
+ 
+ 
+Liabilities- Liabilities are obligations or debts that an enterprise has to pay at some time in the 
+future. They represent creditors’ claims on the firm’s assets. 
+Current Liabilities - Current liabilities are those that are due within a year. These primarily 
+occur as part of regular business operations. Due to the short-term nature of thes
+*****************************************
+
+s operations. Due to the short-term nature of these financial 
+obligations, they should be managed with consideration of the company’s liquidity.
+
+*Short Term Borrowings 
+ 
+*Trade Payables 
+ 
+*Other Current Liabilities 
+ 
+*Short Term Provisions 
+ 
+ 
+ 
+Non-Current Liabilities - Non-current (long-term) liabilities are those that are due after more 
+than one year. 
+*Long Term Borrowings 
+ 
+* Deferred Tax Liabilities 
+ 
+* Other Long Term Liabilities 
+ 
+*Long Terms Provision 
+ 
+Capital 
+Capital Amoun
+*****************************************
+
+
+ 
+*Long Terms Provision 
+ 
+Capital 
+Capital Amount invested by the owner in the firm is known as capital. It may be brought in the 
+form of cash or assets by the owner for the business entity capital are an obligation and a claim 
+on the assets of business. It is, therefore, shown as capital on the liabilities side of the balance 
+sheet. 
+Sales 
+Sales are total revenues from goods or services sold or provided to customers. Sales may be cash 
+sales or credit sales. 
+Revenues 
+ 
+These are the amo
+*****************************************
+
+es or credit sales. 
+Revenues 
+ 
+These are the amounts of the business earned by selling its products or providing services to 
+customers, called sales revenue. Other items of revenue common to many businesses are: 
+commission, interest, dividends, royalties, rent received, etc. Revenue is also called income 
+Expenses 
+ 
+Costs incurred by a business in the process of earning revenue are known as expenses. Generally, 
+expenses are measured by the cost of assets consumed or services used during an
+*****************************************
+
+cost of assets consumed or services used during an accounting 
+period. The usual items of expenses are: depreciation, rent, wages, salaries, interest, cost of 
+heater, light and water, telephone, etc.
+
+Profit 
+ 
+The excess of revenues of a period over its related expenses during an accounting year is profit. 
+Profit increases the investment of the owners. 
+ 
+ 
+Gain 
+ 
+A profit that arises from events or transactions which are incidental to business such as sale of 
+fixed assets, winning a court 
+*****************************************
+
+ss such as sale of 
+fixed assets, winning a court case, appreciation in the value of an asset. 
+Loss 
+ 
+The excess of expenses of a period over its related revenues its termed as loss. It decreases in 
+owner’s equity. 
+Goods 
+ 
+It refers to the products in which the business unit is dealing, i.e. in terms of which it is buying 
+and selling or producing and selling. The items that are purchased for use in the business are not 
+called goods. For example, for a furniture dealer purchase of chairs a
+*****************************************
+
+ample, for a furniture dealer purchase of chairs and tables is termed as 
+goods, while for other it is furniture and is treated as an asset. Similarly, for a stationery 
+merchant, stationery is goods, whereas for others it is an item of expense (not purchases) 
+Drawings 
+ 
+Withdrawal of money and/or goods by the owner from the business for personal use is known as 
+drawings. Drawings reduce the investment of the owners. 
+Purchases 
+Purchases are total amount of goods procured by a business on cr
+*****************************************
+
+total amount of goods procured by a business on credit and on cash, for use or sale. 
+In a trading concern, purchases are made of merchandise for resale with or without processing. 
+Stock 
+ 
+Stock (inventory) is a measure of something on hand-goods, spares and other items in a business. 
+It is called Stock in hand. In a trading concern, the stock on hand is the amount of goods which 
+are lying unsold as at the end of an accounting period is called closing stock (ending inventory). 
+In a manufact
+*****************************************
+
+d closing stock (ending inventory). 
+In a manufacturing company, closing stock comprises raw materials, semi-finished goods and 
+finished goods on hand on the closing date. Similarly, opening stock (beginning inventory) is the 
+amount of stock at the beginning of the accounting period.
+
+Debtors 
+ 
+Debtors are persons and/or other entities who owe to an enterprise an amount for buying goods 
+and services on credit. The total amount standing against such persons and/or entities on the 
+closing dat
+*****************************************
+
+t such persons and/or entities on the 
+closing date, is shown in the balance sheet as sundry debtors on the asset side. 
+ 
+ 
+ 
+ 
+Creditors 
+ 
+Creditors are persons and/or other entities that have to be paid by an enterprise an amount for 
+providing the enterprise goods and services on credit. 
+ 
+ 
+ 
+Generally Accepted Accounting Principles 
+In order to maintain uniformity and consistency in accounting records, certain rules or principles 
+have been developed which are generally accepted by the a
+*****************************************
+
+en developed which are generally accepted by the accounting profession. These rules are 
+called by different names such as principles, concepts, conventions, postulates, assumptions and 
+modifying principles. 
+The term ‘principle’ has been defined by AICPA as ‘A general law or rule adopted or professed 
+as a guide to action, a settled ground or basis of conduct or practice’. The word ‘generally’ 
+means ‘in a general manner’, i.e., pertaining to many persons or cases or occasions. Thus, 
+Generall
+*****************************************
+
+any persons or cases or occasions. Thus, 
+Generally Accepted Accounting Principles (GAAP) refers to the rules or guidelines adopted for 
+recording and reporting of business transactions, in order to bring uniformity in the preparation 
+and the presentation of financial statements. For example, one of the important rule is to record 
+all transactions on the basis of historical cost, which is verifiable from the documents such as 
+cash receipt for the money paid. This brings in objectivity in the 
+*****************************************
+
+the money paid. This brings in objectivity in the process of recording and makes 
+the accounting statements more acceptable to various users. 
+The Generally Accepted Accounting Principles have evolved over a long period of time on the 
+basis of past experiences, usages or customs, statements by individuals and professional bodies 
+and regulations by government agencies and have general acceptability among most accounting 
+professionals. However, the principles of accounting are not static in nat
+*****************************************
+
+the principles of accounting are not static in nature. These are constantly 
+influenced by changes in the legal, social and economic environment as well as the needs of the 
+users. 
+These principles are also referred as concepts and conventions. The term concept refers to the 
+necessary assumptions and ideas which are fundamental to accounting practice, and the term 
+convention connotes customs or traditions as a guide to the preparation of accounting statements.
+
+Basic Accounting Concepts 
+The 
+*****************************************
+
+nting statements.
+
+Basic Accounting Concepts 
+The basic accounting concepts are referred to as the fundamental ideas or basic assumptions 
+underlying the theory and practice of financial accounting and are broad working rules for all 
+accounting activities and developed by the accounting profession. The important concepts have 
+been listed as below: 
+• Business entity 
+ 
+• Money measurement 
+ 
+• Going concern 
+ 
+• Accounting period 
+ 
+• Cost 
+ 
+• Dual aspect (or Duality) 
+ 
+• Revenue recognition
+*****************************************
+
+ Dual aspect (or Duality) 
+ 
+• Revenue recognition (Realization) 
+ 
+• Matching 
+ 
+• Full disclosure 
+ 
+• Consistency 
+ 
+• Conservatism 
+ 
+• Materiality 
+ 
+• Objectivity 
+ 
+Business Entity Concept 
+ 
+The concept of business entity assumes that business has a distinct and separate entity from its 
+owners. It means that for the purposes of accounting, the business and its owners are to be 
+treated as two separate entities. Keeping this in view, when a person brings in some money as 
+capital into hi
+*****************************************
+
+ a person brings in some money as 
+capital into his business, in accounting records, it is treated as liability of the business to the 
+owner. Here, one separate entity (owner) is assumed to be giving money to another distinct entity 
+(business unit). Similarly, when the owner withdraws any money from the business for his 
+personal expenses (drawings), it is treated as reduction of the owner’s capital and consequently a 
+reduction in the liabilities of the business.
+
+Assets = Liabilities + Capit
+*****************************************
+
+ies of the business.
+
+Assets = Liabilities + Capital 
+Money Measurement Concept 
+ 
+The concept of money measurement states that only those transactions and happenings in an 
+organization which can be expressed in terms of money such as sale of goods or payment of 
+expenses or receipt of income, etc., are to be recorded in the book of accounts. 
+Going Concern Concept 
+ 
+The concept of going concern assumes that a business firm would continue to carry out its 
+operations indefinitely, i.e. for a f
+*****************************************
+
+rry out its 
+operations indefinitely, i.e. for a fairly long period of time and would not be liquidated in the 
+foreseeable future. This is an important assumption of accounting as it provides the very basis for 
+showing the value of assets in the balance sheet. 
+Accounting Period Concept 
+ 
+Accounting period refers to the span of time at the end of which the financial statements of an 
+enterprise are prepared, to know whether it has earned profits or incurred losses during that 
+period and what
+*****************************************
+
+ts or incurred losses during that 
+period and what exactly is the position of its assets and liabilities at the end of that period. Such 
+information is required by different users at regular interval for various purposes, as no firm can 
+wait for long to know its financial results as various decisions are to be taken at regular intervals 
+on the basis of such information. The financial statements are, therefore, prepared at regular 
+interval, normally after a period of one year, so that timely 
+*****************************************
+
+rmally after a period of one year, so that timely information is made available to the 
+users. This interval of time is called accounting period. 
+Cost Concept 
+ 
+The cost concept requires that all assets are recorded in the book of accounts at their purchase 
+price, which includes cost of acquisition, transportation, installation and making the asset ready 
+to use. 
+Dual Aspect 
+ 
+Concept Dual aspect is the foundation or basic principle of accounting. It provides the very basis 
+for recording b
+*****************************************
+
+nting. It provides the very basis 
+for recording business transactions into the book of accounts. This concept states that every 
+transaction has a dual or two-fold effect and should therefore be recorded at two places. 
+The duality principle is commonly expressed in terms of fundamental Accounting Equation, 
+which is as follows :
+
+Revenue Recognition (Realization) Concept 
+ 
+The concept of revenue recognition requires that the revenue for a business transaction should 
+be included in the accoun
+*****************************************
+
+ness transaction should 
+be included in the accounting records only when it is realized. 
+Matching Concept 
+The process of ascertaining the amount of profit earned or the loss incurred during a particular 
+period involves deduction of related expenses from the revenue earned during that period. The 
+matching concept emphasizes exactly on this aspect. It states that expenses incurred in an 
+accounting period should be matched with revenues during that period. It follows from this that 
+the revenu
+*****************************************
+
+that period. It follows from this that 
+the revenue and expenses incurred to earn these revenues must belong to the same accounting 
+period. 
+Full Disclosure 
+ 
+Concept Information provided by financial statements are used by different groups of people 
+such as investors, lenders, suppliers and others in taking various financial decisions. In the 
+corporate form of organization, there is a distinction between those managing the affairs of the 
+enterprise and those owning it. Financial statements
+*****************************************
+
+terprise and those owning it. Financial statements, however, are the only or basic means of 
+communicating financial information to all interested parties. 
+Consistency Concept 
+ 
+The accounting information provided by the financial statements would be useful in drawing 
+conclusions regarding the working of an enterprise only when it allows comparisons over a 
+period of time as well as with the working of other enterprises. 
+Conservatism Concept 
+ 
+The concept of conservatism requires that profi
+*****************************************
+
+
+ 
+The concept of conservatism requires that profits should not to be recorded until realized but all 
+losses, even those which may have a remote possibility, are to be provided for in the books of 
+account. To illustrate, valuing closing stock at cost or market value whichever is lower; creating 
+provision for doubtful debts, discount on debtors; writing of intangible assets like goodwill, 
+patents, etc. from the book of accounts are some of the examples of the application of the 
+principle of 
+*****************************************
+
+ examples of the application of the 
+principle of conservatism. 
+Materiality Concept 
+ 
+The concept of materiality requires that accounting should focus on material facts. Efforts 
+should not be wasted in recording and presenting facts, which are immaterial in the 
+determination of income. The materiality of a fact depends on its nature and the amount 
+involved. Any fact would be considered as material if it is reasonably believed that its knowledge 
+would influence the decision of informed user
+*****************************************
+
+dge 
+would influence the decision of informed user of financial statements.
+
+Objectivity Concept 
+ 
+The concept of objectivity requires that accounting transaction should be recorded in an 
+objective manner, free from the bias of accountants and others. This can be possible when each 
+of the transaction is supported by verifiable documents or vouchers. 
+ 
+ 
+ 
+ 
+Systems of Accounting 
+The systems of recording transactions in the book of accounts are generally classified into two 
+types, viz. Doub
+*****************************************
+
+re generally classified into two 
+types, viz. Double entry system and Single entry system. 
+Double entry system is based on the principle of “Dual Aspect” which states that every 
+transaction has two effects, viz. receiving of a benefit and giving of a benefit. Each transaction, 
+therefore, involves two or more accounts and is recorded at different places in the ledger. The 
+basic principle followed is that every debit must have a corresponding credit. Thus, one account 
+is debited and the other
+*****************************************
+
+redit. Thus, one account 
+is debited and the other is credited. 
+ 
+ 
+ 
+The double entry bookkeeping was introduced between the 13th and 14th centuries, and one of 
+its first mentions is found in Luca Pacioli’s book“Summa de Arithmetica, Geometria,”, 
+published in 1494. He was well-known as the Father of Accounting. 
+Single entry system is not a complete system of maintaining records of financial 
+transactions. It does not record two-fold effect of each and every transaction. Instead of 
+maintain
+*****************************************
+
+f each and every transaction. Instead of 
+maintaining all the accounts, only personal accounts and cash book are maintained under this 
+system. In fact, this is not a system but a lack of system as no uniformity is maintained in the 
+recording of transactions. 
+Basis of Accounting 
+From the point of view the timing of recognition of revenue and costs, there can be two broad 
+approaches to accounting. These are: 
+Cash basis; and 
+Accrual basis.
+
+Accounting Standards 
+Accounting standards are writ
+*****************************************
+
+ccounting Standards 
+Accounting standards are written policy documents covering the aspects of recognition, 
+measurement, treatment, presentation and disclosure of accounting transactions in financial 
+statements. Accounting standard is an authoritative statement issued by ICAI, a professional 
+body of accounting in our country. The objective of accounting standard is to bring uniformity in 
+different accounting policies in order to eliminate non comparability of financial statements for 
+enhanc
+*****************************************
+
+ comparability of financial statements for 
+enhancing reliability of financial statements. Secondly, the accounting standard provides a set of 
+standard accounting policies, valuation norms and disclosure requirements. In addition to 
+improving credibility of accounting data, accounting standard enhances comparability of 
+financial statements, both intra and inter enterprises. Such comparisons are very effective and 
+widely used for assessment of firms’ performance by the users of accounting. 
+I
+*****************************************
+
+ firms’ performance by the users of accounting. 
+Importance of Accounting 
+ 
+1. Keeps a record of business transactions 
+ 
+Accounting is important as it keeps a systematic record of the organization’s financial 
+information. Up-to-date records help users compare current financial information to historical 
+data. With full, consistent, and accurate records, it enables users to assess the performance of a 
+company over a period of time. 
+ 
+2. Facilitates decision-making for management 
+ 
+Accountin
+*****************************************
+
+itates decision-making for management 
+ 
+Accounting is especially important for internal users of the organization. Internal users may 
+include the people that plan, organize, and run the organization. The management team needs 
+accounting in making important decisions. Business decisions may range from deciding to 
+pursue geographical expansion to improving operational efficiency. 
+ 
+3. Communicates results 
+ 
+Accounting helps to communicate company results to various users. Investors, lenders,
+*****************************************
+
+pany results to various users. Investors, lenders, and 
+other creditors are the primary external users of accounting information. Investors may be 
+deciding to buy shares in the company, while lenders need to analyze their risk in deciding to 
+lend. It is important for companies to establish credibility with these external users through 
+relevant and reliable accounting information. 
+ 
+4. Meets legal requirements 
+ 
+Proper accounting helps organizations ensure accurate reporting of financial ass
+*****************************************
+
+zations ensure accurate reporting of financial assets and liabilities. 
+The system of accounting helps to ensure that a company’s financial statements are legally and 
+accurately reported.
+
+Accounting Equation 
+ 
+Accounting equation signifies that the assets of a business are always equal to the total of its 
+liabilities and capital (owner’s equity). 
+ 
+The equation reads as follows: A = L + C, 
+Where 
+A = Assets 
+ 
+L = Liabilities 
+C = Capital 
+The above equation can also be presented in the fo
+*****************************************
+
+The above equation can also be presented in the following forms as its derivatives to enable the 
+determination of missing figures of Capital(C) or Liabilities(L). 
+ 
+(i) A – L = C 
+(ii) A – C = L 
+ 
+ 
+ 
+Books of Original Entry 
+The book in which the transaction is recorded for the first time is called journal or book of 
+original entry. The source document, as discussed earlier, is required to record the transaction in 
+the journal. This practice provides a complete record of each transaction i
+*****************************************
+
+e provides a complete record of each transaction in one place and links 
+the debits and credits for each transaction. After the debits and credits for each transaction are 
+entered in the journal, they are transferred to the individual accounts. The process of recording 
+transactions in journal is called journalizing. Once the journalizing process is completed, the 
+journal entry provides a complete and useful description of the event’s effect on the organization. 
+The process of transferring jo
+*****************************************
+
+ the organization. 
+The process of transferring journal entry to individual accounts is called posting. This sequence 
+causes the journal to be called the Book of Original Entry and the ledger account as the Principal 
+Book of entry. In this context, it should be noted that on account of the number and commonality 
+of most transactions, the journal is subdivided into a number of books of original entry as 
+follows: 
+ 
+(a) Journal Proper 
+ 
+(b) Cash book 
+ 
+(c) Other day books:
+
+(i) Purchases (jo
+*****************************************
+
+sh book 
+ 
+(c) Other day books:
+
+(i) Purchases (journal) book 
+ 
+(ii) Sales (journal) book 
+(iii)Purchase Returns (journal) book 
+(iv) Sale Returns (journal) book 
+ 
+(v) Bills Receivable (journal) book 
+ 
+(vi) Bills Payable (journal) book 
+ 
+ 
+ 
+ 
+ 
+Journal 
+ 
+This is the basic book of original entry. In this book, transactions are recorded in the 
+chronological order, as and when they take place. Afterwards, transactions from this book are 
+posted to the respective accounts. Each transaction is
+*****************************************
+
+ed to the respective accounts. Each transaction is separately recorded after determining the 
+particular account to be debited or credited. The format of Journal is shown is figure -
+
+The first column in a journal is Date on which the transaction took place. 
+ 
+In the Particulars column, the account title to be debited is written on the first line beginning 
+from the left hand corner and the word ‘Dr.’ is written at the end of the column. The account title 
+to be credited is written on the secon
+*****************************************
+
+ount title 
+to be credited is written on the second line leaving sufficient margin on the left side with a prefix 
+‘To’. Below the account titles, brief description of the transaction is given which is called 
+Narration. Having written the Narration a line is drawn in the Particulars column, which 
+indicates the end of recording the specific journal entry. 
+ 
+The column relating to Ledger Folio records the page number of the ledger book on which 
+relevant account is appears. This column is fille
+*****************************************
+
+
+relevant account is appears. This column is filled up at the time of posting and not at the time of 
+making journal entry. The Debit amount column records the amount against the account to be 
+debited and similarly the Credit Amount column records the amount against the account to be 
+credited.
+
+The Ledger 
+ 
+The ledger is the principal book of accounting system. It contains different accounts where 
+transactions relating to that account are recorded. A ledger is the collection of all the accou
+*****************************************
+
+orded. A ledger is the collection of all the accounts, 
+debited or credited, in the journal proper and various special journal .A ledgers may be in the 
+form of bound register, or cards, or separate sheets may be maintained in a loose leaf binder. In 
+the ledger, each account is opened preferably on separate page or card 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Title of the account : The Name of the item is written at the top of the format as the title of the 
+account. The title of the account ends with suffix ‘Accou
+*****************************************
+
+. The title of the account ends with suffix ‘Account’. 
+ 
+Dr./Cr. : Dr. means Debit side of the account that is left side and Cr. means Credit side of the 
+account, i.e. right side. 
+ 
+Date : Year, Month and Date of transactions are posted in chronological order in this column. 
+ 
+Particulars : Name of the item with reference to the original book of entry is written on 
+debit/credit side of the account.
+
+Journal Folio : It records the page number of the original book of entry on which relevant 
+
+*****************************************
+
+ of the original book of entry on which relevant 
+transaction is recorded. This column is filled up at the time of posting. 
+ 
+Amount : This column records the amount in numerical figure, corresponding to what has been 
+entered in the amount column of the original book of entry. 
+ 
+Distinction between Journal and Ledger 
+ 
+The Journal and the Ledger are the most important books of the double entry mechanism of 
+accounting and are indispensable for an accounting system. 
+ 
+1. The Journal is the b
+*****************************************
+
+r an accounting system. 
+ 
+1. The Journal is the book of first entry (original entry); the ledger is the book of second entry. 
+ 
+2. The Journal is the book for chronological record; the ledger is the book for analytical record. 
+ 
+3. The Journal, as a book of source entry, gets greater importance as legal evidence than the 
+ledger. 
+ 
+4. Transaction is the basis of classification of data within the Journal; Account is the basis of 
+classification of data within the ledger. 
+ 
+5. Process of reco
+*****************************************
+
+n of data within the ledger. 
+ 
+5. Process of recording in the Journal is called Journalizing; the process of recording in the 
+ledger is known as Posting. 
+ 
+Subsidiary Books  
+Subsidiary Books are the books that record the transactions which are similar in nature in an 
+orderly manner. They are also known as special journals or Daybooks. In big business 
+institutions, it is not easy to record all the transactions in one journal and post them into various 
+accounts. So, for the easy and accurat
+*****************************************
+
+to various 
+accounts. So, for the easy and accurate recording of all the transactions, the journal is subdivided 
+into many subsidiary books. For every type of transaction, there is a separate book. 
+ 
+Types of Subsidiary Books 
+There are basically 8 types of subsidiary books that are used for recording different types of 
+transactions. 
+ 
+ 
+ 
+The 8 Subsidiary books are as follows: 
+1. Cash Book 
+2. Purchase Book 
+3. Sales Book 
+4. Purchase Return Book
+
+5. Sales Return Book 
+6. Bills Receivable 
+*****************************************
+
+n Book
+
+5. Sales Return Book 
+6. Bills Receivable Book 
+7. Bills Payable Books 
+8. Journal Proper 
+ 
+1. Cash Book 
+The first and most important subsidiary book is the cash book. It records all the 
+transactions related to cash and bank receipts and payments. There are 3 types of cash 
+books that are maintained by an organization. They are: 
+Single Column Cash Book: A single column cash book is like a ledger account. It 
+contains a debit side and a credit side. All Cash receipts are recorded on t
+*****************************************
+
+a credit side. All Cash receipts are recorded on the debit side, 
+and all the cash payments are recorded on the credit side of the cash book. 
+ 
+ 
+Double Column Cash Book: Double Column Cash Book is the same as that of Single Column 
+Cash Book; only an extra column of discount is added on both the debit and credit sides of the 
+cash book. It records discounts allowed on the debit side and discounts received on the credit 
+side of the cash book. 
+ 
+The format of the double-column cash book is giv
+*****************************************
+
+ 
+The format of the double-column cash book is given below. 
+ 
+ 
+Triple Column Cash Book: Triple Column Cash Book contains all the columns of a double 
+column cash book and also has an extra column for the bank. The format of the triple column 
+cash book is given below
+
+2. Purchase Book 
+Purchase Book is a subsidiary book that is used to record all the transactions related to 
+credit purchases. The purchases of the asset are never recorded in the purchase book. 
+ 
+ 
+ 
+3. Sales Book 
+The Sales Bo
+*****************************************
+
+ purchase book. 
+ 
+ 
+ 
+3. Sales Book 
+The Sales Book records all the transactions related to credit sales. The sales book cannot 
+record the sale of assets. The sales book format is given below. 
+ 
+ 
+4. Purchase Return Book 
+The purchase return book, also known as the return outward book, is used to record 
+transactions of all the returns made to the supplier. A debit note is issued against every 
+return and is recorded in the Purchase Return Book.
+
+5. Sales Return Book 
+The sales return book re
+*****************************************
+
+k.
+
+5. Sales Return Book 
+The sales return book records all the transactions related to inward returns. It is also 
+known as a return inward book. When the customer returns goods, a credit note is issued 
+to the customer for every return, and it is recorded in the Sales Return Book. 
+ 
+ 
+ 
+6. Bills Receivable Book 
+The Bills Receivable Book records all the transactions of bills drawn in favour of the 
+business. The total of the bills receivable book is posted on the debit side of the Bills 
+Rece
+*****************************************
+
+ook is posted on the debit side of the Bills 
+Receivable account. The Format of Bills Receivable Book is as follows. 
+ 
+ 
+7. Bills Payable Book 
+The Bills Payable Book records all the transactions related to bills that are drawn on the 
+business and are payable by the business. The Bills Payable Books Format is as follows.
+
+8. Journal Proper 
+There are certain transactions that cannot be recorded in any of the above-mentioned 
+books; these transactions are termed miscellaneous transactions. So, 
+*****************************************
+
+ctions are termed miscellaneous transactions. So, the Journal Proper is 
+used to record all the miscellaneous transactions. It includes transactions such as credit 
+purchase and sale of assets, depreciation, etc. 
+ 
+ 
+ 
+Petty Cash Book 
+ 
+In every organization, a large number of small payments such as conveyance, cartage, postage, 
+telegrams and other expenses (collectively recorded under miscellaneous expenses) are made. 
+These are generally repetitive in nature. If all these payments are handl
+*****************************************
+
+etitive in nature. If all these payments are handled by the cashier and are 
+recorded in the main cash book, the procedure is found to be very cumbersome. The cashier may 
+be overburdened and the cash book may become very bulky. To avoid this, large organizations 
+normally appoint one more cashier (petty cashier) and maintain a separate cash book to record 
+these transactions. Such a cash book maintained by petty cashier is called petty cash book. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Trial Balance 
+A trial balance is
+*****************************************
+
+. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Trial Balance 
+A trial balance is a statement showing the balances, or total of debits and credits, of all the 
+accounts in the ledger with a view to verify the arithmetical accuracy of posting into the ledger 
+accounts. Trial balance is an important statement in the accounting process as it shows the final 
+position of all accounts and helps in preparing the final statements. 
+Objectives of Preparing the Trial Balance 
+ 
+The trial balance is prepared to fulfill the following ob
+*****************************************
+
+al balance is prepared to fulfill the following objectives : 
+ 
+1. To ascertain the arithmetical accuracy of the ledger accounts.
+
+2. To help in locating errors. 
+ 
+3. To help in the preparation of the financial statements. (Profit & Loss account and Balance 
+Sheet). 
+ 
+ 
+Format of Trial Balance 
+ 
+ 
+ 
+ 
+ 
+ 
+Classification of Errors 
+ 
+Keeping in view the nature of errors, all the errors can be classified into the following four 
+categories: 
+• Errors of Commission 
+ 
+• Errors of Omission 
+ 
+• E
+*****************************************
+
+rrors of Commission 
+ 
+• Errors of Omission 
+ 
+• Errors of Principle 
+ 
+• Compensating Errors
+
+Errors of Commission 
+ 
+These are the errors which are committed due to wrong posting of transactions, wrong totaling 
+or wrong balancing of the accounts, wrong casting of the subsidiary books, or wrong recording 
+of amount in the books of original entry, 25,000 to Preetpal Traders (a supplieretc. For 
+example: Raj Hans Traders paid of goods). This transaction was correctly recorded in the 
+cashbook. 
+*****************************************
+
+nsaction was correctly recorded in the 
+cashbook. 
+ 
+Errors of Omission 
+ 
+The errors of omission may be committed at the time of recording the transaction in the books of 
+original entry or while posting to the ledger. For example, credit sales 10,000, not entered in the 
+sales book. When the recording ofto Mohan transaction is partly omitted from the books, it is 
+an error of partial omission. If in the above example, credit sales had been duly recorded in the 
+sales book but the posting from
+*****************************************
+
+y recorded in the 
+sales book but the posting from sales book to Mohan’s account has not been made, it would be 
+an error of partial omission. 
+ 
+Errors of Principle 
+ 
+Accounting entries are recorded as per the generally accepted accounting principles. If any of 
+these principles are violated or ignored, errors resulting from such violation are known as errors 
+of principle. An error of principle may occur due to incorrect classification of expenditure or 
+receipt between capital and revenue. 
+
+*****************************************
+
+nditure or 
+receipt between capital and revenue. 
+Compensating Errors 
+When two or more errors are committed in such a way that the net effect of these errors on the 
+debits and credits of accounts is nil, such errors are called compensating errors. Such errors do 
+not affect the tallying of the trial balance. 10,000 resulting inFor example, if purchases book 
+has been overcast by 10,000 in purchases account and sales returns book isexcess debit of 
+Rs10,000 resulting in short debit to sales r
+*****************************************
+
+t of 
+Rs10,000 resulting in short debit to sales returns account is aunder cast by Rs 10,000 resulting 
+in short debit to sales returns account is case of two errors compensating each other’s effect. One 
+plus is set off by the other minus, the net effect of these two errors is nil and so they do not affect 
+the agreement of trial balance 
+Rectification of Errors From the point of view of rectification, the errors may be classified into 
+the following two categories: 
+(a) Errors which do not af
+*****************************************
+
+lowing two categories: 
+(a) Errors which do not affect the trial balance. 
+ 
+(b) Errors which affect the trial balance 
+ 
+Rectification of Errors which do not affect the Trial Balance
+
+Classify and Summarize Information 
+Information collected and recorded by financial accounting is properly categorized according to 
+their nature. Financial accounting involves classifying and summarizing all financial information 
+recorded at the initial step. All transactions of similar nature are grouped togeth
+*****************************************
+
+ transactions of similar nature are grouped together under one head 
+by making accounts like Sales, Purchase, Rent, Salaries, and Interest etc. Grouping of same 
+nature transactions together adds convenience in understanding of information collected. 
+ 
+Prepares Financial Statements 
+Financial accounting prepares financial statements like cash flow statement, income statement, 
+balance sheet etc. These financial statements depict the true financial position of business. 
+Financial statements are
+*****************************************
+
+al position of business. 
+Financial statements are the result of various information collected and analyzed in overall 
+process of financial accounting. All financial strength and weakness of business are determined 
+by preparation of financial statements. 
+ 
+Interprets Financial Information 
+Financial accounting interprets information from several analysis conducted and financial 
+statements prepared. It understands and explains the results of several relationships establishes 
+by analysis to d
+*****************************************
+
+everal relationships establishes 
+by analysis to different users for easy understanding and decision making. 
+Rectification of Errors which do not affect the Trial Balance these errors are committed in two or 
+more accounts. Such errors are also known as two sided errors. They can be rectified by 
+recording a journal entry giving the correct debit and credit to the concerned accounts. 
+Rectification of Errors affecting Trial Balance 
+ 
+The errors which affect only one account can be rectified by
+*****************************************
+
+ which affect only one account can be rectified by giving an explanatory note in the 
+account affected or by recording a journal entry with the help of the Suspense Account. 
+Suspense Account 
+Suspense Account Even if the trial balance does not tally due to the existence of one sided errors, 
+accountant has to carry forward his accounting process prepare financial statements. The 
+accountant tallies his trial balance by putting the difference on shorter side as ‘suspense account’. 
+Scope of Acco
+*****************************************
+
+shorter side as ‘suspense account’. 
+Scope of Accounting 
+Records Financial Transactions 
+ 
+Financial accounting records each and every financial transaction taking place in the business 
+organization. It maintains a clear and systematic record of all information in the form of journals 
+and various subsidiary books. It avoids any confusion or loss because if any problem arises these 
+records can be easily checked. All transaction cannot be just memorized by humans without 
+recording them and th
+*****************************************
+
+memorized by humans without 
+recording them and that makes the financial accounting important part of every business.
+
+Communicates All Outcomes 
+Financial accounting serves the needs of all external stakeholders by delivering them true and 
+accurate picture of the company’s financial affairs. It communicates them all financial 
+information by providing them with financial reports routinely. 
+ 
+Determines and Maintains Financial Position 
+Financial accounting determines fair and actual image of 
+*****************************************
+
+al accounting determines fair and actual image of financial position of business. Finance 
+is termed as lifeline of business activities and its management is quite important for every 
+organization. Mismanagement of financial resources may have adverse effects on the company’s 
+performance. Financial accounting records and analyzes each financial aspect of business. 
+ 
+Nature of Accounting 
+ 
+Accounting Is First Step 
+Accounting is start when a financial transaction takes place. It records the f
+*****************************************
+
+inancial transaction takes place. It records the financial transaction 
+after that communicates this information to its users, then the user use this information for their 
+decision making. 
+ 
+Accounting Is An Art And Science: 
+Accounting is an Art and Science as well. Accounting is an art of recording, classifying and 
+summarizing of financial transactions. Accounting is science as well as it requires certain 
+principles (accounting principle). 
+ 
+Accounting Is a Process 
+Accounting is a proces
+*****************************************
+
+
+ 
+Accounting Is a Process 
+Accounting is a process recording of financial transaction, summarizing, analyzing, and 
+reporting to the user of accounting information. 
+ 
+Accounting Deals With Financial Transactions Only 
+Financial accounting is considering only monetary transactions. It does not take into account 
+various non-financial aspects such as market competition, economic conditions, government 
+rules, and regulations, etc. 
+ 
+Historic In Nature 
+Financial accounting considers only those 
+*****************************************
+
+Nature 
+Financial accounting considers only those transactions which are of historic nature. Day-to-day 
+activities transactions are recorded and the information is provided after a period of time. All 
+financial decisions of the future are taken on the basis of this past information. 
+ 
+Records Actual Cost 
+Financial accounting records the actual cost of the transaction and does not consider the price 
+fluctuations taking place from time to time. It records the historical cost or the actual cos
+*****************************************
+
+. It records the historical cost or the actual cost of the 
+assets or liability.
+
+Financial Statements 
+ 
+ 
+ 
+Financial Statements It has been emphasised that various users have diverse informational 
+requirements. Instead of generating particular information useful for specific users, the business 
+prepares a set of financial statements, which in general satisfies the informational needs of the 
+users. 
+ 
+The basic objectives of preparing financial statements are : 
+ 
+(a) To present a true and 
+*****************************************
+
+ial statements are : 
+ 
+(a) To present a true and fair view of the financial performance of the business; 
+ 
+(b) To present a true and fair view of the financial position of the business; and 
+ 
+For this purpose, the firm usually prepares the following financial statements: 
+ 
+1. Trading and Profit and Loss Account 
+ 
+2. Balance Sheet 
+ 
+Trading and Profit and Loss account, also known as Income statement, shows the financial 
+performance in the form of profit earned or loss sustained by the busi
+*****************************************
+
+orm of profit earned or loss sustained by the business. 
+ 
+Balance Sheet shows financial position in the form of assets, liabilities and capital. These are 
+prepared on the basis of trial balance and additional information, if any. 
+ 
+ 
+ 
+Trading and Profit and Loss Account Trading and Profit and Loss account is prepared to 
+determine the profit earned or loss sustained by the business enterprise during the accounting 
+period. It is basically a summary of revenues and expenses of the business an
+*****************************************
+
+ummary of revenues and expenses of the business and calculates the net 
+figure termed as profit or loss. Profit is revenue less expenses. If expenses are more than 
+revenues, the figure is termed as loss. Trading and Profit and Loss account summarizes the 
+performance for an accounting period. 
+ 
+Relevant Items in Trading and Profit and Loss Account 
+ 
+The different items appearing in the trading and profit and loss account are explained hereunder 
+ 
+Items on the debit side 
+ 
+Opening stock : It
+*****************************************
+
+r 
+ 
+Items on the debit side 
+ 
+Opening stock : It is the stock of goods in hand at the beginning of the accounting year. This is 
+the stock of goods which has been carried forward from the previous year and remains 
+unchanged during the year and appears in the trial balance. In the trading account it appears on 
+the debit side because it forms the part of cost of goods sold for the current accounting year.
+
+Purchases less returns : Goods, which have been bought for resale appears as purchases o
+*****************************************
+
+have been bought for resale appears as purchases on the 
+debit side of the trading account. They include both cash as well as credit purchases. Goods 
+which are returned to suppliers are termed as purchases return. It is shown by way of deduction 
+from purchases and the computed amount is known as Net purchases. 
+Wages : Wages refer to remuneration paid to workers who are directly engaged in factory for 
+loading, unloading and production of goods and are debited to trading account. 
+Carriage inw
+*****************************************
+
+ and are debited to trading account. 
+Carriage inwards/Freight inwards: These expenses are the items of transport expenses, which 
+are incurred on bringing materials/goods purchased to the place of business. These items are paid 
+in respect of purchases made during the year and are debited to the trading account. 
+Fuel/Water/Power/Gas : These items are used in the production process and hence are part of 
+expenses. 
+Packaging material and packing charges : Cost of packaging material used in the 
+*****************************************
+
+ charges : Cost of packaging material used in the product are 
+direct expenses as it refers to small containers which form part of goods sold. 
+Salaries : These include salaries paid to the administration, godown and warehouse staff for the 
+services rendered by them for running the business. If salaries are paid in kind by providing 
+certain facilities (called perks) to the employees such as rent free accommodation, meals, 
+uniform, medical facilities should also be regarded as salaries and deb
+*****************************************
+
+lities should also be regarded as salaries and debited to the profit and loss 
+account. 
+Rent paid : These include office and godown rent, municipal rates and taxes, factory rent, rates 
+and taxes. The amount of rent paid is shown on the debit side of the profit and loss account. 
+Interest paid : Interest paid on loans, bank overdraft, renewal of bills of exchange, etc. is an 
+expense and is debited to profit and loss account. 
+Commission paid: Commission paid or payable on business transactions
+*****************************************
+
+ommission paid or payable on business transactions undertaken through the 
+agents is an item of expense and is debited to profit and loss account. 
+Repairs : Repairs and small renewals/ replacements relating to plant and machinery, furniture, 
+fixtures, fittings, etc. for keeping them in working condition are included under this head. Such 
+expenditure is debited to profit and loss account. 
+Miscellaneous expenses : Though expenses are classified and booked under different heads, but 
+certain ex
+*****************************************
+
+ and booked under different heads, but 
+certain expenses being of small amount clubbed together and are called miscellaneous expenses. 
+In normal usage these expenses are called Sundry expenses or Trade expenses. 
+Items on the credit side 
+ 
+(i) Sales less returns : Sales account in trial balance shows gross total sales(cash as well 
+as credit) made during the year. It is shown on the credit side of the trading account.
+
+Goods returned by customers are called return inwards and are shown as dedu
+*****************************************
+
+rs are called return inwards and are shown as deduction 
+from total sales and the computed amount is known as net sales. 
+(ii)  Other incomes : Besides salaries and other gains and incomes are also recorded in 
+the profit and loss account. Examples of such incomes are rent received, dividend 
+received, interest received, discount received, commission received, etc.
+
+Gross Profit = Sales – (Purchases + Direct Expenses) 
+ 
+Net Profit = Gross Profit + Other Incomes – Indirect Expenses
+
+Balance Shee
+*****************************************
+
+ + Other Incomes – Indirect Expenses
+
+Balance Sheet 
+The Balance Sheet is a statement that shows the financial position of the business. It records the 
+assets and liabilities of the business at the end of the accounting period after the preparation of 
+trading and profit and loss accounts 
+ 
+Importance of Balance Sheet: 
+Balance sheet analysis can say many things about a company’s achievement. Few essential 
+factors of the balance sheet are listed below: 
+ 
+ Creditors, investors, and other sta
+*****************************************
+
+ed below: 
+ 
+ Creditors, investors, and other stakeholders use this financial tool to know the financial 
+status of a business.
+ It is used to analyse a company’s growth by comparing different years.
+ While applying for a business loan, a company has to submit a balance sheet to the bank.
+
+Relevant Items in the Balance Sheet 
+ 
+Current Assets: Current assets are those which are either in the form of cash or a can be 
+converted into cash within a year. The examples of such assets are cash i
+*****************************************
+
+hin a year. The examples of such assets are cash in hand/bank, bills 
+receivable, stock of raw materials, semi-finished goods and finished goods, sundry debtors, short 
+term investments, prepaid expenses, etc. 
+ 
+Current Liabilities: Current liabilities are those liabilities which are expected to be paid within 
+a year and which are usually to be paid out of current assets. The examples of such liabilities are 
+bank overdraft, bills payable, sundry creditors, short-term loans, outstanding expens
+*****************************************
+
+ry creditors, short-term loans, outstanding expenses, etc. 
+ Stakeholders can find out the business accomplishment and liquidity position of a 
+company.
+ Company’s balance sheet analysis can detect business expansion and future expenses.
+ 
+ 
+ 
+Format of Balance Sheet-
+
+Fixed Assets: Fixed assets are those assets, which are held on a long-term basis in the business. 
+Such assets are not acquired for the purpose of resale, e.g. land, building, plant and machinery, 
+furniture and fixtures, etc.
+*****************************************
+
+plant and machinery, 
+furniture and fixtures, etc. Sometimes the term ‘Fixed Block’ or ‘Block Capital’ is also used for 
+them. 
+ 
+Intangible Assets : These are such assets which cannot be seen or touched. Goodwill, Patents, 
+Trademarks are some of the examples of intangible assets. 
+ 
+Investments: Investments represent the funds invested in government securities, shares of a 
+company, etc. They are shown at cost price. If, on the date of preparation the balance sheet, the 
+market price of invest
+*****************************************
+
+ion the balance sheet, the 
+market price of investments is lower than the cost price, a footnote to that effect may be 
+appended to the balance sheet. 
+ 
+Long-term Liabilities : All liabilities other than the current liabilities are known as long-term 
+liabilities. Such liabilities are usually payable after one year of the date of the balance sheet. The 
+important items of long term liabilities are long-term loans from bank and other financial 
+institutions. 
+ 
+Capital: It is the excess of asset
+*****************************************
+
+nstitutions. 
+ 
+Capital: It is the excess of assets over liabilities due to outsiders. It represents the amount 
+originally contributed by the proprietor/ partners as increased by profits and interest on capital 
+and decreased by losses drawings and interest on drawings. 
+ 
+Drawings : Amount withdrawn by the proprietor is termed as drawings and has the effect of 
+reducing the balance on his capital account. Therefore, the drawings account is closed by 
+transferring its balance to his capital acc
+*****************************************
+
+ed by 
+transferring its balance to his capital account. However it is shown by way of deduction from 
+capital in the balance sheet. 
+ 
+ 
+ 
+ 
+ 
+Need for Adjustments 
+According to accrual concept of accounting, the profit or loss for an accounting year is not based 
+on the revenues realized in cash and the expenses paid in cash during that year. There may exist 
+some receipts and expenses in the current year which partially relate to the previous year or to 
+the next year. Also, there may exist in
+*****************************************
+
+ear or to 
+the next year. Also, there may exist incomes and expenses relating to the current year that still 
+need to be brought into books of account. Such items duly adjusted, the final accounts will not 
+reflect the true and fair view of the state of affairs of the business. 
+There are certain items which are not recorded on day-to-day basis such as depreciation on fixed 
+assets, interest on capital, etc. These are adjusted at the time of preparing financial statements. 
+The purpose of making
+*****************************************
+
+aring financial statements. 
+The purpose of making various adjustments is to ensure that the final accounts reveal the true 
+profit or loss and the true financial position of the business. The items which usually need 
+adjustments are:
+
+1. Closing stock 
+ 
+2. Outstanding/expenses 
+ 
+3. Prepaid/Unexpired expenses 
+ 
+4. Accrued income 
+ 
+5. Income received in advance 
+ 
+6. Depreciation 
+ 
+7. Bad debts 
+ 
+8. Provision for doubtful debts 
+ 
+9. Provision for discount on debtors 
+ 
+10. Manager’s commi
+*****************************************
+
+ion for discount on debtors 
+ 
+10. Manager’s commission 
+ 
+11. Interest on capital 
+ 
+Closing Stock 
+The closing stock represents the cost of unsold goods lying in the stores at the end of the 
+accounting period. The adjustment with regard to the closing stock is done by (i) by crediting it 
+to the trading and profit and loss account, and (ii) by showing it on the asset side of the balance 
+sheet. 
+Outstanding Expenses 
+It is quite common for a business enterprise to have some unpaid expenses in
+*****************************************
+
+usiness enterprise to have some unpaid expenses in the normal course 
+of business operations at the end of an accounting year. Such items usually are wages, salaries, 
+interest on loan, etc. When expenses of an accounting period remain unpaid at the end of an 
+accounting period, they are termed as outstanding expenses. 
+Prepaid Expenses 
+There are several items of expense which are paid in advance in the normal course of business 
+operations. At the end of the accounting year, it is found that t
+*****************************************
+
+the end of the accounting year, it is found that the benefits of such expenses have 
+not yet been fully received; a portion of its benefit would be received in the next accounting year. 
+This portion of expense is carried forward to the next year and is termed as prepaid expenses.
+
+Accrued Income 
+ 
+It may also happen that certain items of income such as interest on loan, commission, rent, etc. 
+are earned during the current accounting year but have not been actually received by the end of 
+the 
+*****************************************
+
+ave not been actually received by the end of 
+the same year. Such incomes are known as accrued income. 
+Income Received in Advance 
+ 
+Sometimes, a certain income is received but the whole amount of it does not belong to the 
+current period. The portion of the income which belongs to the next accounting period is termed 
+as income received in advance or an Unearned Income. 
+Depreciation 
+Depreciation is the decline in the value of assets on account of wear and tear and passage of 
+time. It is tre
+*****************************************
+
+t of wear and tear and passage of 
+time. It is treated as a business expense and is debited to profit and loss account. This, in effect, 
+amounts to writing-off a portion of the cost of an asset which has been used in the business for 
+the purpose of earning profits. 
+Bad Debts 
+Bad debts refer to the amount that the firm has not been able to realise from its debtors. It is 
+regarded as a loss and is termed as bad debt. 
+Provision for Bad and Doubtful Debts 
+ 
+We make a reasonable estimate of pr
+*****************************************
+
+btful Debts 
+ 
+We make a reasonable estimate of provision of loss and provide the same. Such provision is 
+called provision for bad debts and is created by debiting profit and loss account. Provision for 
+doubtful debts is also shown as a deduction from the debtors on the asset side of the balance 
+sheet. 
+Provision for Discount on Debtors 
+ 
+A business enterprise allows discount to its debtors to encourage prompt payments. Discount 
+likely to be allowed to customers in an accounting year can be
+*****************************************
+
+ allowed to customers in an accounting year can be estimated and provided for by 
+creating a provision for discount on debtors. Provision for discount is made on good debtors who 
+are arrived at by deducting further bad debts and the provision for doubtful debts. 
+Manager’s Commission 
+ 
+The manager of the business is sometimes given the commission on the net profit of the 
+company. The percentage of the commission is applied on the profit either before charging such 
+commission or after chargin
+*****************************************
+
+ before charging such 
+commission or after charging such commission.
+
+Interest on Capital 
+ 
+Sometimes, the proprietor may like to know the profit made by the business after providing for 
+interest on capital. In such a situation, interest is calculated at a given rate of interest on capital as 
+at the beginning of the accounting year. If however, any additional capital is brought during the 
+year, the interest may also be computed on such amount from the date on which it was brought 
+into the b
+*****************************************
+
+ from the date on which it was brought 
+into the business. 
+ 
+ 
+ 
+ 
+Differences between Trial Balance and Balance Sheet:
+
+Figure :- Showing treatment of various types of adjustment(Source- NCERT) 
+ 
+Meaning of Analysis of Financial Statements 
+Financial statement analysis is a judgmental process which aims to estimate current and past 
+financial positions and the results of the operation of an enterprise, with primary objective of 
+determining the best possible estimates and predictions about th
+*****************************************
+
+e best possible estimates and predictions about the future conditions. It essentially 
+involves regrouping and analysis of information provided by financial statements to establish 
+relationships and throw light on the points of strengths and weaknesses of a business enterprise, 
+which can be useful in decision-making involving comparison with other firms (cross sectional 
+analysis) and with firms’ own performance, over a time period (time series analysis). 
+Significance of Analysis of Financial
+*****************************************
+
+ analysis). 
+Significance of Analysis of Financial Statements 
+Finance manager 
+Financial analysis focuses on the facts and relationships related to managerial performance, 
+corporate efficiency, financial strengths and weaknesses and creditworthiness of the company. A 
+finance manager must be well-equipped with the different tools of analysis to make rational 
+decisions for the firm. The tools for analysis help in studying accounting data so as to determine
+
+the continuity of the operating poli
+*****************************************
+
+to determine
+
+the continuity of the operating policies, investment value of the business, credit ratings and 
+testing the efficiency of operations. The techniques are equally important in the area of financial 
+control, enabling the finance manager to make constant reviews of the actual financial operations 
+of the firm to analyze the causes of major deviations, which may help in corrective action 
+wherever indicated. 
+Top management 
+ 
+The importance of financial analysis is not limited to the 
+*****************************************
+
+tance of financial analysis is not limited to the finance manager alone. It has a broad 
+scope which includes top management in general and other functional managers. Management of 
+the firm would be interested in every aspect of the financial analysis. It is their overall 
+responsibility to see that the resources of the firm are used most efficiently and that the firm’s 
+financial condition is sound. 
+Trade payables 
+ 
+Trade payables, through an analysis of financial statements, appraises not o
+*****************************************
+
+ analysis of financial statements, appraises not only the ability of the 
+company to meet its short-term obligations, but also judges the probability of its continued 
+ability to meet all its financial obligations in future. Trade payables are particularly interested in 
+the firm’s ability to meet their claims over a very short period of time. Their analysis will, 
+therefore, evaluate the firm’s liquidity position. 
+Lenders 
+ 
+Suppliers of long-term debt are concerned with the firm’s long term s
+*****************************************
+
+erm debt are concerned with the firm’s long term solvency and survival. They 
+analyze the firm’s profitability over a period of time, its ability to generate cash, to be able to pay 
+interest and repay the principal and the relationship between various sources of funds (capital 
+structure relationships). Long-term lenders analyze the historical financial statements to assess its 
+future solvency and profitability. 
+Investors 
+ 
+Investors, who have invested their money in the firm’s shares, are i
+*****************************************
+
+e invested their money in the firm’s shares, are interested about the firm’s 
+earnings. As such, they concentrate on the analysis of the firm’s present and future profitability. 
+They are also interested in the firm’s capital structure to ascertain its influences on firm’s earning 
+and risk 
+Labor unions 
+ 
+Labor unions analyze the financial statements to assess whether it can presently afford a wage 
+increase and whether it can absorb a wage increase through increased productivity or by raising
+*****************************************
+
+rease through increased productivity or by raising 
+the prices.
+
+Others: The economists, researchers, etc., analyze the financial statements to study the present 
+business and economic conditions. The government agencies need it for price regulations, 
+taxation and other similar purposes. 
+Objectives of Analysis of Financial Statements 
+The analysis is undertaken to serve the following purposes (objectives): 
+ 
+• To assess the current profitability and operational efficiency of the firm as a who
+*****************************************
+
+ty and operational efficiency of the firm as a whole as well as 
+its different departments so as to judge the financial health of the firm. 
+• To ascertain the relative importance of different components of the financial position of the 
+firm. 
+• To identify the reasons for change in the profitability/financial position of the firm. 
+ 
+• To judge the ability of the firm to repay its debt and assessing the short-term as well as the 
+long-term liquidity position of the firm. 
+ 
+ 
+Nature of Financi
+*****************************************
+
+idity position of the firm. 
+ 
+ 
+Nature of Financial Statements 
+Financial statements are prepared using facts relating to events, which are recorded 
+chronologically. Thus, we have to first record all these facts in monetary terms. 
+1. Recorded facts: We need to first record facts in monetary form to create the statements. For this, we 
+need to account for figures of accounts like fixed assets, cash, trade receivables, etc. 
+2. Accounting conventions: Accounting Standards prescribe certain conv
+*****************************************
+
+tions: Accounting Standards prescribe certain conventions applicable in the 
+process of accounting. We have to apply these conventions while preparing these statements. For 
+example, the valuation of inventory at cost price or market price, depending on whichever is lower. 
+3. Postulates: Apart from conventions, even postulates play a big role in the preparation of these 
+statements. Postulates are basically presumptions that we must make in accounting. For example, the 
+going concern postulate 
+*****************************************
+
+unting. For example, the 
+going concern postulate presumes a business will exist for a long time. Hence, we have to treat assets 
+on a historical cost basis. 
+4. Personal judgments: Even personal opinions and judgments play a big role in the preparation of 
+these statements. Thus, we have to rely on our own estimates while calculating things like 
+depreciation. 
+Scope of Financial Statements- 
+ Analyze financial ratios to assess profitability, solvency, working capital management, liquidity, 
+a
+*****************************************
+
+olvency, working capital management, liquidity, 
+and operating effectiveness. 
+ Compare current performance with historical conditions using trend analysis. 
+ Compare with peer companies or industry averages to find out how well companies are 
+performing.
+
+Accounting Fundamentals: 
+ 
+Bill of Exchange 
+ 
+According to the Negotiable Instruments Act 1881- 
+ 
+“A bill of exchange is defined as an instrument in writing containing an unconditional order, 
+signed by the maker, directing a certain pers
+*****************************************
+
+er, 
+signed by the maker, directing a certain person to pay a certain sum of money only to, or to the 
+order of a certain person or to the bearer of the instrument.” 
+Features of a bill of exchange 
+ 
+• A bill of exchange must be in writing. 
+ 
+• It is an order to make payment. 
+ 
+• The order to make payment is unconditional. 
+ 
+• The maker of the bill of exchange must sign it. 
+ 
+• The payment to be made must be certain. 
+ 
+• The date on which payment is made must also be certain. 
+ 
+• The bill
+*****************************************
+
+ayment is made must also be certain. 
+ 
+• The bill of exchange must be payable to a certain person. 
+ 
+• The amount mentioned in the bill of exchange is payable either on demand or on the expiry 
+of a fixed period of time. 
+• It must be stamped as per the requirement of law. 
+ 
+ 
+ 
+Parties to a Bill of Exchange- 
+ 
+There are three parties to a bill of exchange: 
+ 
+(1) Drawer is the maker of the bill of exchange. A seller/creditor who is entitled to receive 
+money from the debtor can draw a bill 
+*****************************************
+
+to receive 
+money from the debtor can draw a bill of exchange upon the buyer/debtor. The drawer after 
+writing the bill of exchange has to sign it as maker of the bill of exchange. 
+(2) Drawee is the person upon whom the bill of exchange is drawn. Drawee is the purchaser or 
+debtor of the goods upon whom the bill of exchange is drawn.
+
+(3) Payee is the person to whom the payment is to be made. The drawer of the bill himself will 
+be the payee if he keeps the bill with him till the date of its pa
+*****************************************
+
+he keeps the bill with him till the date of its payment. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Advantages of Bill of Exchange 
+ 
+1. Framework for relationships: A bill of exchange represents a device, which provides a 
+framework for enabling the credit transaction between the seller/ creditor and buyer/debtor 
+on an agreed basis. 
+2. Certainty of terms and conditions: The creditor knows the time when he would receive the 
+money so also debtor is fully aware of the date by which he has to pay the money. This is d
+*****************************************
+
+e date by which he has to pay the money. This is due to 
+the fact that terms and conditions of the relationships between debtor and creditor such as 
+amount required to be paid; date of payment; interest to be paid, if any, place of payment are 
+clearly mentioned in the bill of exchange.
+
+3.  Convenient means of credit: A bill of exchange enables the buyer to buy the goods on credit 
+and pay after the period of credit. However, the seller of goods even after extension of credit 
+can get payment 
+*****************************************
+
+s even after extension of credit 
+can get payment immediately either by discounting the bill with the bank or by endorsing it in 
+favour of a third party. 
+4. Conclusive proof: The bill of exchange is a legal evidence of a credit transaction implying 
+thereby that during the course of trade buyer has obtained credit from the seller of the goods, 
+therefore, he is liable to pay to the seller. In the event of refusal of making the payment, the 
+law requires the creditor to obtain a certificate fro
+*****************************************
+
+ requires the creditor to obtain a certificate from the Notary to make it a conclusive 
+evidence of the happening. 
+5. Easy transferability: A debt can be settled by transferring a bill of exchange through 
+endorsement and delivery 
+ 
+ 
+Maturity of Bill 
+ 
+The term maturity refers the date on which a bill of exchange or a promissory note becomes 
+due for payment. In arriving at the maturity date three days, known as days of grace, must be 
+added to the date on which the period of credit expires 
+*****************************************
+
+to the date on which the period of credit expires instrument is payable 
+ 
+ 
+Example- if a bill dated March 05 is payable 30 days after date it, falls due on April 07, i.e., 33 
+days after March 05 If it were payable one month after date, the due date would be April 08, 
+i.e., one month and 3 days after March 05. However, where the date of maturity is a public 
+holiday, the instrument will become due on the preceding business day. In this case if April 08, 
+falls on a public holiday then the Apr
+*****************************************
+
+ April 08, 
+falls on a public holiday then the April 07 will be the maturity date. 
+Discounting of Bill 
+ 
+If the holder of the bill needs funds, he can approach the bank for encashment of the bill before 
+the due date. The bank shall makes the payment of the bill after deducting some interest 
+(called discount in this case). This process of encashing the bill with the bank is called 
+discounting the bill. The bank gets the amount from the drawee on the due date.
+
+Accounting Treatment-
+
+|
+
+direc
+*****************************************
+
+ on the due date.
+
+Accounting Treatment-
+
+|
+
+directl;
+
+Books of Creditor/Drawer [Books of Debtor/
+
+Sale /Purchase of goods Purchases A/e Dr.
+To Sales A/c To Creditor’s A/c
+
+Receiving/Accepting the bill | Bills Receivable A/e Dr. [Creditors A/c Dr.
+To Debtor's A/c To Bills Payable A/e
+
+Collection of the bill Cash/BankA/e Dr. Payable A/c Dr.
+To Bills Receivable A/c To Cash/Bank A/i
+
+2. When the bill is retained by the drawer with him and sent to bank for collection
+few days before maturity
+
+— eeri
+*****************************************
+
+nk for collection
+few days before maturity
+
+— eerie a
+Sale/Purchase of goods Debior's Ave Dr. |Purchases A/c Dr.
+
+To Sales A/c To Creditor’s A/c
+Receiving /Accepting the bill | Bills Receivable A7e Dr. [Creditors Ave Dr.
+
+To Debtor's A/c To Bills Payable A/c
+
+Sending the bil for collectian] Bills sent for
+collection A/c by
+‘To Bill Receivable A/c
+
+On Receiving from the bank Bank A/c Dr.
+advice that the bill has been To Bill Sent for
+collected Collection A/e
+
+e
+tl
+
+g
+FF
+
+5
+
+i
+
+When the drawer get
+*****************************************
+
+lection A/e
+
+e
+tl
+
+g
+FF
+
+5
+
+i
+
+When the drawer gets the bill discounted from the bank
+
+Books of Creditor/Drawer [Hooks of Debtor/
+Acceptor
+Sale/Purchase of goods Debtor's A/e Dr. |PurchasesA/e Dr.
+To Sales A/c To Creditor’s A/e
+Receiving /Accepting the bill | Bills Receivable A/e Dr. |CreditorsA/e Dr,
+To Debtor's A/c To Bills payable A/c
+
+Discounting the bill Bank A/c Dr. No entry
+Discount A/c Dr.
+To Bills Receivable Aj:
+On maturity of the bill Noentry Bills payable A/c Dr.
+To Bank A/c
+
+4
+
+|
+
+Di
+*****************************************
+
+oentry Bills payable A/c Dr.
+To Bank A/c
+
+4
+
+|
+
+Dishonour of a Bill 
+ 
+A bill is said to have been dishonoured when the drawee fails to make the payment on the date 
+of maturity. In this situation, liability of the acceptor is restored. Therefore, the entries made on 
+the receipt of the bill should be reversed. For example, Anju received bill of exchange duly 
+accepted by Manju, which was dishonoured. 
+ 
+ 
+Retiring of the Bill 
+ 
+There are instances when a bill of exchange is arranged to be reti
+*****************************************
+
+ces when a bill of exchange is arranged to be retired before the due date by 
+mutual understanding between the drawer and the drawee. This happens when the drawee of 
+the bill has funds at his disposal and makes a request to the drawer or holder to accept the 
+payment of the bill before its maturity. If the holder agrees to do so, the bill is said to have been 
+retired. 
+Noting Charge 
+ 
+The Noting charges refers to the charges on the bills of exchange that was dishonor. 
+ 
+Noting refers to the 
+*****************************************
+
+change that was dishonor. 
+ 
+Noting refers to the recording of the event in which a bill of exchange is dishonor by the noting 
+public and it is utilized as an evidence of dishonor. 
+Hence, the charges that a person paid on the dishonor of bill of exchange or on the noting is 
+called as the noting charges. 
+ 
+ 
+Promissory Note 
+ 
+According to the Negotiable Instruments Act 1881, a promissory note is defined as an 
+instrument in writing (not being a bank note or a currency note), containing an un
+*****************************************
+
+ a bank note or a currency note), containing an unconditional 
+undertaking signed by the maker, to pay a certain sum of money only to or to the order of a 
+certain person, or to the bearer of the instrument. 
+Following features of a promissory- 
+ 
+• It must be in writing 
+ 
+• It must contain an unconditional promise to pay. 
+ 
+• The sum payable must be certain.
+
+• It must be signed by the maker. 
+ 
+• The maker must sign it. 
+ 
+• It must be payable to a certain person. 
+• It should be properly st
+*****************************************
+
+e to a certain person. 
+• It should be properly stamped. 
+ 
+Parties to a Promissory Note 
+ 
+There are two parties to a promissory note. 
+ 
+1. Maker or Drawer is the person who makes or draws the promissory note to pay a certain 
+amount as specified in the promissory note. He is also called the promisor. 
+2. Drawee or Payee is the person in whose favour the promissory note is drawn. He is called 
+the promisee. 
+ 
+ 
+ 
+Holder in due course 
+A holder in due course holds the negotiable instrument fre
+*****************************************
+
+ in due course holds the negotiable instrument free from any defect of title of prior 
+parties, and free from defences available to prior parties among themselves, and may enforce 
+payment of the instrument for the full amount thereof against all parties liable thereon.
+
+Bank Reconciliation Statement 
+ 
+Bank reconciliation statement is a report or statement prepared by the business to match the 
+bank transactions recorded in the books of accounts with the bank statement. The bank 
+reconciliation
+*****************************************
+
+ with the bank statement. The bank 
+reconciliation statement helps to check the correctness of the entries recorded in the 
+books of accounts and thereby, ensures the accuracy of bank balances. 
+ 
+ 
+ 
+ 
+ 
+ 
+Need for Reconciliation 
+ 
+It is generally experienced that when a comparison is made between the bank balance as 
+shown in the firm’s cash book, the two balances do not tally. Hence, we have to first ascertain 
+the causes of difference thereof and then reflect them in a statement called Bank
+*****************************************
+
+f and then reflect them in a statement called Bank Reconciliation 
+Statement to reconcile (tally) the two balances. 
+Reconciliation of the cash book and the bank passbook balances amounts to an explanation of 
+differences between them. The differences between the cash book and the bank passbook are 
+caused by: 
+• Timing differences on recording of the transactions. 
+ 
+• Errors made by the business or by the bank.
+
+Timing Differences 
+ 
+When a business compares the balance of its cash book with t
+*****************************************
+
+iness compares the balance of its cash book with the balance shown by the bank 
+passbook, there is often a difference, which is caused by the time gap in recording the 
+transactions relating either to payments or receipts. The factors affecting time gap includes- 
+*Cheques issued by the bank but not yet presented for payment. 
+ 
+*Cheques paid into the bank but not yet collected. 
+ 
+*Direct debits made by the bank on behalf of the customer. 
+ 
+*Amounts directly deposited in the bank account. 
+ 
+*
+*****************************************
+
+ounts directly deposited in the bank account. 
+ 
+*Interest and dividends collected by the bank. 
+ 
+*Direct payments made by the bank on behalf of the customers. 
+ 
+* deposited/bills discounted dishonoured. 
+ 
+ 
+ 
+Differences Caused by Errors 
+ 
+*Errors committed in recording transaction by the firm 
+ 
+*Errors committed in recording transactions by the bank
+
+Balance as per cash book (favourable balance)
+Add:
+1. Cheques issued but not presented
+
+2. Credits in the pass book only
+(a) Interest credit
+*****************************************
+
+ Credits in the pass book only
+(a) Interest credited in bank statement
+(b) Dividend and other income
+(c) Direct deposit by a party
+3. Any error in cash book/ bank statement which has the
+effect of increasing the balance as per bank statement
+
+Less:
+
+1. Cheques deposited but not credited
+
+2. Cheques dishonoured but not entered in cash book
+
+3. Debits in bank statement only
+(a) Interest debited
+(b) Insurance premium, loan instalment, etc., paid as
+
+per standing instructions
+
+(c) Direct payment by 
+*****************************************
+
+
+per standing instructions
+
+(c) Direct payment by banker
+
+4. Any error in cash book/ bank statement which has the
+effect of decreasing the balance as per bank statement
+
+Enterprise resource planning (ERP) 
+Enterprise resource planning (ERP) refers to a type of software that organizations use to manage 
+day-to-day business activities such as accounting, procurement, project management, risk 
+management and compliance, and supply chain operations. A complete ERP suite also 
+includes enterprise per
+*****************************************
+
+A complete ERP suite also 
+includes enterprise performance management, software that helps plan, budget, predict, and 
+report on an organization’s financial results. 
+ 
+ 
+Benefits of ERP 
+ 
+ 
+1. Enhanced Business Reporting: 
+ Better reporting tools with real-time information 
+ A single source of truth – one integrated database for all business processes 
+2. Better customer service: 
+ Better access to customer information 
+ Faster response times 
+ Improved on-time delivery 
+ Improved order 
+*****************************************
+
+es 
+ Improved on-time delivery 
+ Improved order accuracy 
+3. Improved Inventory Costs: 
+ Only carry as much inventory as needed, avoid these common issues 
+ Too much inventory, and higher overhead costs 
+ Too little inventory, and longer customer fulfillment times 
+4. Boosted Cash Flow:
+
+ Better invoicing and better collections tools to bring cash in faster 
+ Faster cash means more cash on-hand for the business 
+5. Cost Savings: 
+ Improved inventory planning 
+ Better procurement managem
+*****************************************
+
+d inventory planning 
+ Better procurement management 
+ Better customer service 
+ Improved vendor relationship management 
+6. Better Data & Cloud Security: 
+ Dedicated security resources 
+ Avoid installing malicious software 
+ Data distributed across multiple servers 
+7. Business Process Improvements: 
+ Automate manual or routine tasks 
+ Implement smarter workflows 
+ Gain efficiency 
+8. Supply Chain Management: 
+ Effective demand forecasting and lean inventory 
+ Reduce production bottl
+*****************************************
+
+ting and lean inventory 
+ Reduce production bottlenecks 
+ Transparency through the business 
+ 
+Accounting software 
+ 
+Accounting software manages and records the day-to-day financial transactions of an 
+organization, including fixed asset management, expense management, revenue management, 
+accounts receivable, accounts payable, and reporting and analytics. A complete accounting 
+system keeps track of an organization’s assets, liabilities, revenues, and expenses. These 
+transactions then popul
+*****************************************
+
+nues, and expenses. These 
+transactions then populate the general ledger in real time, providing CFOs, treasurers, 
+and controllers immediate access to real time, accurate financial data. It also allows P&L 
+owners visibility into their performance at the operational level
+
+Other Important notes- 
+ 
+Difference between Bookkeeping and Accounting- 
+ 
+ 
+ 
+Contra Entries 
+ 
+A contra entry is recorded when the debit and credit affect the same parent account 
+and resulting in a net zero effect to the 
+*****************************************
+
+ccount 
+and resulting in a net zero effect to the account. These are transactions that are 
+recorded between cash and bank accounts. 
+For example, a company withdraws cash from the bank account to meet its 
+daily expenses and this entry is recorded as follows: cash Account is debited 
+while the Bank account is credited.
+
+Differences between the trade discount and cash discount
+
+Consignment and Joint Ventures: 
+ 
+Consignment 
+ 
+Consignment is an arrangement in which goods are left in the possessi
+*****************************************
+
+rrangement in which goods are left in the possession of an 
+authorized third party to sell. 
+ 
+Goods sold in this way are said to be "consigned" to a third party for sale. Items 
+sold on consignment are typically sold by consignment shops, which receive a 
+percentage of the revenue from the sale (sometimes a very large percentage) in the 
+form of commission.
+
+Parties to a Consignment 
+ 
+ Consignor or Principal: This is the party that sends the goods. He is the actual 
+owner of the goods. 
+ Con
+*****************************************
+
+oods. He is the actual 
+owner of the goods. 
+ Consignee or Agent: This is the party that receives the goods. He does not 
+own the goods but just keeps control over them. As the names suggest, the 
+consignor and consignee have a principal-agent relationship between them. The 
+consignor is principal for the consignee, who becomes his agent. 
+ 
+Features: 
+1. Two Parties: Consignment accounting mainly involves two party’s consignor 
+and consignee 
+2.  Transfer of Procession: Procession of goods tra
+*****************************************
+
+.  Transfer of Procession: Procession of goods transferred from consignor to 
+consignee 
+3. Agreement: There is a pre-agreement between the consignor and consignee for 
+terms and conditions of the consignment. 
+4.  No Transfer of Ownership: The ownership of goods remains in the hands of 
+the consignor until the consignee sells it. The only procession of goods is 
+transferred to a consignee. 
+5.  Re-Conciliation: At the end of the year or periodic intervals consignor sends 
+Proforma invoice while
+*****************************************
+
+ intervals consignor sends 
+Proforma invoice while consignee sends account sale details and both reconcile 
+their accounts. 
+6.  Separate Accounting: There is independent accounting done of consignment 
+account in the books of consignor and consignee. Both prepare consignment 
+account and record the journal entries of goods through consignment account 
+only.
+
+Advantages 
+Increase in Business Exposure: Due to consignment sales increase, thereby 
+increase in business exposure. It is a cost-effecti
+*****************************************
+
+ncrease in business exposure. It is a cost-effective method to expand the business. 
+Lower Inventory Cost: Less inventory holding costs for the consignor; 
+Incentives to Consignee: When consignee sells on behalf of the consignor, the 
+former receives a commission and other incentives. 
+Business Growth: Consignment benefits both consignor and consignee. 
+Consignor gets lower inventory bearing cost, and consignee without investment 
+earns the commission by selling on behalf of the consignor. 
+ 
+ 
+
+*****************************************
+
+ssion by selling on behalf of the consignor. 
+ 
+ 
+Disadvantages 
+Lower Profit Margin: Due to consignment, the consignor has to pay commission 
+to the consignee, thereby resulting in a lower profit margin in the hands of the 
+consignor. 
+Negligence by Consignee: Consignee’s negligence may create the problem. 
+Risk of Goods Damaged: There is a high risk of goods damaged at the 
+consignee’s place or during transport, especially perishable goods. 
+High Charges: Sometimes, there are high maintenance 
+*****************************************
+
+gh Charges: Sometimes, there are high maintenance charges of goods to be 
+borne by consignee and high shipping or conveyance charges to be borne by 
+consignor. This is the place of the consignee, and the consignor is far away from 
+each other. 
+ 
+ 
+Commission 
+Simple Commission − This is usually a fixed percentage on the total sale, 
+calculated as per mutually agreed terms. 
+Over-riding Commission − In case of an extra-ordinary sale of the goods, some 
+specific amount is payable to consignee in 
+*****************************************
+
+ some 
+specific amount is payable to consignee in the form of an incentive is called
+
+overriding commission. Over-riding commission is also calculated on the total 
+sales. 
+Del-credere Commission − “An agreement by which an agent or factor, in 
+consideration of an additional premium or commission (called a del credere 
+commission), engages, when he sells goods on credit, to insure, warrant, or 
+guarantee to his principal the solvency of the purchaser, the engagement of the 
+factor being to pay t
+*****************************************
+
+aser, the engagement of the 
+factor being to pay the debt himself if it is not punctually discharged by the buyer 
+when it becomes due. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Loss of Goods 
+There may be two types of losses as explained below – 
+Normal Loss − Normal loss may occur due to inherent characteristics of goods 
+like evaporation, drying up of goods, etc. It is not separately shown in the 
+consignment account, but included in the cost of goods sold and the closing stock 
+by inflating the rate per unit. 
+ 
+ 
+Abn
+*****************************************
+
+ng stock 
+by inflating the rate per unit. 
+ 
+ 
+Abnormal Loss − An abnormal loss may occur due to any accidental reason. It is 
+credited to the consignment account to calculate actual profitability. Valuation of
+
+closing stock is done on the same basis as explained earlier i.e. proportionate cost 
++ proportionate direct expenses. 
+ 
+ 
+Journal Entries-
+
+Difference between Sale and Consignment
+
+BASIS FOR
+CONSIGNMENT SALE
+COMPARISON
+
+Meaning When the goods are A transaction in which
+delivered to the
+*****************************************
+
+ goods are A transaction in which
+delivered to the agent by the goods are exchanged
+owner for selling purposes. is for a price is known as
+known as Consignment. a sale.
+
+Parties Consignor and Consignee Seller and Buyer
+
+Relationship Principal and Agent Creditor and Debtor
+
+between parties
+
+Possessionand Possession is transferred. but Both are transferred
+
+Ownership ownership is not transferred, _ with the transfer of
+until they are sold to the final goods.
+consumer.
+
+Returning back = The consign
+*****************************************
+
+nal goods.
+consumer.
+
+Returning back = The consignee canreturnthe The buyer cannot
+
+of goods unsold stock to the consignor. return the goods to the
+seller until and unless
+the seller agrees to the
+same.
+
+Risk of loss Borne by consignor Borne by buyer
+
+Expenses Met by consignor Met by buyer
+
+incurred
+
+Consideration Commission to the agent. Profit to the seller.
+
+Joint Venture 
+ 
+ 
+ 
+A Joint Venture Account is an agreement where two or more parties join to create 
+a partnership for a specific busi
+*****************************************
+
+ join to create 
+a partnership for a specific business venture or purpose for a particular period. 
+ 
+ 
+Two individuals or firms join to create a partnership for a specific purpose for a 
+short duration or it might be temporary also. The profits or losses are shared in the 
+agreed ration. 
+ 
+Examples- Tata Starbucks Private Limited, formerly known as Tata Starbucks 
+Limited, is a 50:50 joint venture company, owned by Tata Consumer Products and 
+Starbucks Corporation, that owns and manages Starbu
+*****************************************
+
+tarbucks Corporation, that owns and manages Starbucks outlets in India 
+ 
+ 
+A Joint venture between Mahindra-Renault, brings together India’s largest 
+automobile manufacturer Mahindra & Mahindra and world-renowned vehicle 
+maker, Renault SA of France. This joint venture has launched several cars 
+together. 
+Features of Joint Venture Agreement 
+The features of the joint venture are discussed below: 
+1. Duration: This venture is formed for a short duration and so, it is termed as 
+a temporary part
+*****************************************
+
+duration and so, it is termed as 
+a temporary partnership. 
+2. Parties: The parties or the individuals who join to form this venture are 
+called the co-venturers. 
+3. Funds: The funds used for each business are brought to the joint venture 
+account. 
+4. Sharing of Profits or Losses: The profits or losses are shared as per the 
+terms agreed between the co-venturers. If there is no such agreement, it is 
+shared equally.
+
+5. Computation of Profits or Losses: The profit or loss is computed by the 
+c
+*****************************************
+
+r Losses: The profit or loss is computed by the 
+co-venturers on the completion of their business or venture. 
+ 
+ 
+ 
+Purpose of Accounting for Joint Ventures. 
+ 
+1.Joint ventures bring in economies of scale as shared assets, machinery, and expertise help in 
+the capacity ramp-up. 
+2.Economies of scale provide for low-cost production. 
+3. Access to different geographies and newer markets. 
+ 
+Advantages of joint venture 
+ 
+One of the most important joint venture advantages is that it can help busi
+*****************************************
+
+ joint venture advantages is that it can help business grow faster, 
+increase productivity and generate greater profits. Other benefits of joint ventures include: 
+1.access to new markets and distribution networks 
+2.increased capacity 
+3.sharing of risks and costs (ie liability) with a partner 
+4.access to new knowledge and expertise, including specialised staff 
+5.access to greater resources, for example, technology and finance 
+ 
+Difference between Consignment and Joint Venture 
+There are a l
+*****************************************
+
+tween Consignment and Joint Venture 
+There are a lot of differences between consignment and joint venture accounts. 
+1. Meaning: Joint venture is a temporary partnership between two or more 
+parties for a specific business whereas Consignment is just an act of sending 
+the goods by the owner to the seller to sell the goods. 
+2. Parties: The parties in a joint venture are called co-venturers whereas in a 
+consignment act they are referred to as the consignor and the consignee. 
+3. Relationship: I
+*****************************************
+
+e consignor and the consignee. 
+3. Relationship: In a joint venture, the relationship between the parties are like 
+partners whereas in a consignment it is that of a principal and agent. 
+4. Rights: The co-venturers in a joint venture have equal rights whereas in a 
+consignment, the consignor has the rights of the owner or the principal and 
+the consignee has the rights of a seller or an agent. 
+5. Share of Profit/Loss: In a joint venture, the profit or loss is shared as per 
+the agreement where
+*****************************************
+
+ofit or loss is shared as per 
+the agreement whereas in a consignment the consignee receives a 
+commission based on the sale of goods. 
+6. Ownership: In a joint venture, the co-ventures are the owners whereas in a
+
+consignment only the consignor remains the owner. 
+7. Communication: In a joint venture, the parties keep sharing the information 
+regularly whereas in a consignment the consignee just sends an account to 
+the consignor. 
+8. Maintenance of Accounts: The co-venturers maintain accounts 
+*****************************************
+
+e of Accounts: The co-venturers maintain accounts in various 
+methods as agreed in their venture, whereas the parties of the consignment 
+have only one method of accounts maintenance. 
+9. Continuity: In a joint venture, the business comes to an end once the 
+purpose is completed whereas it depends on the consignor and the consignee 
+to decide on the continuity. 
+10. Basis of Accounting: In a joint venture, they follow the cash basis of 
+accounting whereas in a consignment they follow the accrual
+*****************************************
+
+g whereas in a consignment they follow the accrual basis of 
+accounting.
+
+Accounting Records 
+ 
+To keep a record of the joint venture transactions, there are three following types 
+of accounting methods − 
+ When one of the Venturers keeps Accounts, 
+ When Separate Books of Accounts are kept for the Joint Venture, and 
+ When Separate Books of Accounts are not kept for the Joint Venture.
+
+Accounts from Incomplete records or Single Entry System of 
+Accounting 
+ 
+ 
+ 
+“A system of book keeping in 
+*****************************************
+
+f 
+Accounting 
+ 
+ 
+ 
+“A system of book keeping in which as a rule only records of cash and of personal 
+accounts are maintained, it is always incomplete double entry varying with the 
+circumstances.” 
+ 
+ 
+Feature 
+ 
+ 
+ 
+i. Suitability : This system is suitable for small businesses such as sole trader or 
+partnership firm. Limited companies due to legal provisions, cannot maintain 
+accounting books on Single Entry System. 
+ii. Preparation of Cash Book : Generally, a Cash Book is prepared in this 
+*****************************************
+
+Book : Generally, a Cash Book is prepared in this system 
+in which business as well as private transactions are mixed up. 
+iii. Preparation of Personal Accounts: Normally under this system, only personal 
+accounts are prepared and real and nominal accounts are avoided. 
+iv. No Uniformity: This system may differ from firm to firm, because same 
+principles are not followed by all the enterprises 
+v. Requirement of Original Vouchers: Usually under this system, we have to 
+depend on originally vouch
+*****************************************
+
+his system, we have to 
+depend on originally vouchers for collecting the necessary information. 
+vi. Preparation of Final Accounts: In the absence of all nominal and real 
+accounts the final accounts cannot be prepared easily. It is possible after converting 
+the available information into double entry system and missing amounts are 
+determined then Trading & Profit & Loss A/c can be prepared. The amount of all 
+assets and all liabilities can also be computed from incomplete records, but they 
+a
+*****************************************
+
+o be computed from incomplete records, but they 
+are based on estimates. That is the reason that the statement of assets and liabilities 
+prepared under this system at the end of an accounting period is called a Statement 
+of Affairs instead of Balance Sheet.
+
+USES OF SINGLE ENTRY SYSTEM 
+ 
+ 
+ 
+i)Simple Method : Single entry is a very simple method of recording business 
+transactions. 
+ii. Less Expensive: It is less expensive when it is compared to Double Entry 
+System of book keeping. 
+iii. Sui
+*****************************************
+
+to Double Entry 
+System of book keeping. 
+iii. Suitable for Small Concerns: It is mainly suited to small business concerns 
+with limited number of transactions and very few assets and liabilities. 
+iv. No Need of Knowledge of Principles of Book Keeping: Under Single Entry 
+System, accounting records can be easily maintained as their maintenance does not 
+require knowledge of the principles of book keeping. 
+v. Easy to Ascertain Profit or Loss : Ascertainment of profit or loss in much 
+easier. To
+*****************************************
+
+scertainment of profit or loss in much 
+easier. To ascertain profit or loss, the proprietor has to compare the financial 
+position of business at the close of the accounting period with that at the beginning. 
+Limitations of Single Entry System 
+i. Arithmetical Accuracy Cannot be Proved : Trial Balance cannot be prepared 
+and hence, arithmetical accuracy of books cannot be proved or tested. Chances of 
+error, mischief of fraud remaining undetected are high. 
+ii. No Control on Assets: Since asset
+*****************************************
+
+d are high. 
+ii. No Control on Assets: Since asset accounts are not maintained, it may be 
+difficult to keep full control, in order to avoid misappropriations of assets. 
+iii. True Profits cannot be Known : Trading and Profit and Loss Account cannot 
+be prepared and hence, the correct profit earned or loss suffered during the 
+accounting period is not known. 
+iv. Financial Position of the Business cannot be Judged: Balance Sheet, called 
+Statement of Affairs under Single Entry System, is prepare
+*****************************************
+
+t of Affairs under Single Entry System, is prepared in an unsatisfactory 
+manner. The asets and liabilities are not provided from records but are put down by 
+physical inspection and on estimated basis. Hence, Balance Sheet cannot be drawn 
+up with a view to ascertaining the true financial position of the business on a 
+particular date. Thus, exact position of total net assets cannot be known.
+
+v. No Internal Check: Since internal check is not possible, the method gives 
+enough room for errors a
+*****************************************
+
+ssible, the method gives 
+enough room for errors and frauds, besides their detection is very difficult. 
+vi. Difficult to Ascertain the Business Value : The records being inadequate, it is 
+difficult to value the business, especially goodwill. 
+vii. Inadequate for Planning and Control : Accounting information supplied by 
+the accounting records is inadequate for managerial planning and control. 
+viii. Incomplete and Unscientific System : This system is incomplete and 
+unscientific as both the as
+*****************************************
+
+tem is incomplete and 
+unscientific as both the aspects fo a transactions are not recorded and no set rules 
+are followed for recording them. 
+ix. Comparative Study is Difficult : A major defect of this system is that the 
+financial position of the current year cannot be compared with that of the previous 
+year due to incomplete information of transactions of business 
+ 
+ 
+ 
+ 
+ASCERTAINING PROFIT FROM INCOMPLETE RECORDS 
+Net Worth Method or Statement of Affairs Method 
+A Statement of Affairs is 
+*****************************************
+
+ment of Affairs Method 
+A Statement of Affairs is a statement of all assets and liabilities. The difference 
+between the amount of the two sides is taken as capital.
+
+Self-balancing system is a system whereby separate Trial Balance can be taken 
+out from each ledger ..... It is the reverse of the Total Debtors Account in Sales 
+Ledger and Total Creditors Account in Bought Ledger. Under this system ledgers 
+are made self-balancing by opening adjustment accounts 
+ 
+ 
+Advantages of Self Balancing S
+*****************************************
+
+tment accounts 
+ 
+ 
+Advantages of Self Balancing System 
+ 
+ 
+1. Localizes the errors and facilitates in quick detection with minimum efforts; 
+2. Facilitates division of work amongst different accounting staffs in the Accounts 
+department; 
+3. Responsibility for committing errors can be fixed;
+
+4. Possibility of collusion is lessen as the ledgers are maintained by different 
+accounts staff; 
+5. Facilitates the preparation of interim accounts and draft final accounts
+
+The following transactions a
+*****************************************
+
+draft final accounts
+
+The following transactions are to be excluded while preparing self balancing 
+ledger - 
+1. Cash sales 
+2. Provision for bad debts 
+3. Recovery of bad and doubtful debts 
+4. Trade discount 
+5. Bills receivable discounted or matured 
+6. Freight on purchase 
+7. Carriage inward 
+8. Provision for discount on debtors
+
+ACCOUNTING FOR NON-TRADING CONCERN 
+Concerns such as clubs, associations, hospitals, educational institutions, trade 
+unions, charitable institutions are not establ
+*****************************************
+
+de 
+unions, charitable institutions are not established with the object of earning profit 
+but to serve for their members. Hence, they would not prepare the normal trading 
+and profit and loss account. But to avoid misappropriation and embezzlement of 
+members’ funds, it is necessary to prepare or keep proper books of accounts. The 
+non-trading concerns have to maintain the following books of accounts. 
+1] Receipts and payments account 
+2] Income and expenditure account and 
+3] Balance sheet 
+ 
+
+*****************************************
+
+ and expenditure account and 
+3] Balance sheet 
+ 
+Receipts and payments account 
+It is just like a cash book and based on real account. This receipt and payment 
+account will have opening and closing balances. All receipt (both capital and 
+revenue) are recorded on the receipt side (debit side) and payments (both capital 
+and revenue) are recorded on the payment side (credit side). No adjustment such as 
+prepaid expenses, outstanding expenses, Income received in advance, outstanding 
+income, etc
+*****************************************
+
+come received in advance, outstanding 
+income, etc. are required to be done. This account is prepared for particular period 
+and receipt whether relates to this year or previous or future years should be 
+recorded 
+ 
+ 
+Income and expenditure account 
+It is just like a profit and loss account and based on nominal account. There will be 
+no opening and closing balances in this account. All revenue receipts and incomes 
+are recorded on the credit side and all revenue payments and expenses are recor
+*****************************************
+
+de and all revenue payments and expenses are recorded 
+on the debit side and the difference will be either excess of income over 
+expenditure or excess of expenditure over income. This account is based on 
+mercantile system and all adjustments should be incorporated in this account.
+
+Balance Sheet 
+Balance sheet for non-trading concerns are prepared just like a balance sheet of 
+trading concern is prepared. This statement is prepared on a particular date and 
+showing various assets and liabiliti
+*****************************************
+
+lar date and 
+showing various assets and liabilities owned by the concern. 
+ 
+ 
+Important terms used in Non-trading concern 
+ 
+ 
+ 
+1] Legacy: If any money received by any non-trading concerns because of the will 
+of the deceased persons such amount is called legacy and should be capitalized by 
+recording on the receipt side of the receipts and payment account as it is one time 
+receipt and non-recurring in nature. 
+2] Donations: It is the amount contributed by the members to the concern without 
+*****************************************
+
+contributed by the members to the concern without 
+any obligations. It is given just like a gift. It may be general donations or specific 
+donations. If the amount donated by the members without any conditions, it is 
+general donation and will be treated as capital or revenue based on the magnitude 
+of the donations. If the amount donated by the members with any specific 
+conditions, such for construction of rooms, or development of grounds, etc. then 
+such amount will be capitalised and shown o
+*****************************************
+
+ then 
+such amount will be capitalised and shown on the liability side of the balance 
+sheet. 
+3] Sale of any assets: On sale of assets, the amount realised should be compared 
+with the cost, if there is any profit or loss, then such amount will be transferred to 
+income and expenditure account and the amount realised on the sale will appear on 
+the receipt side of the receipts and payments accounts. 
+4] Entrance fees: when any member enrolled into the non-trading concern, they 
+have to pay entr
+*****************************************
+
+to the non-trading concern, they 
+have to pay entrance fees. Sometime this amount may be recorded as capital 
+receipt as it is received only once from the members. Some other time, this amount 
+may be recorded as revenue receipt as it is received every year from different 
+members. No clear instructions for this and hence, the way in which it is treated 
+should be given as foot note.
+
+5] Specific fund: If there is any specific funds, such as building funds, tournament 
+funds, etc. then any incom
+*****************************************
+
+ding funds, tournament 
+funds, etc. then any income and expenditure concerned with that particular event 
+should be adjusted in the specific funds and not to be shown in the income and 
+expenditure account 
+. 6] Sale of sports materials: Sport materials such as bat, balls, etc. are 
+consumable asset. Hence, any amount realised from the sale of sports materials 
+will be treated as income and credited in the income and expenditure account 
+7] Subscriptions: This is the major recurring income recei
+*****************************************
+
+riptions: This is the major recurring income received from the members. 
+Subscription received during the year will be shown as receipts in the receipts and 
+payment account and subscription relating to the current year will be shown in the 
+income and expenditure account. 
+8] Life membership fees: If any members pay the membership fees for the entire 
+life instead of periodical payments, then such amount should be treated as capital 
+receipts and entered in the receipt and payments account and 
+*****************************************
+
+d entered in the receipt and payments account and shown in the liability 
+side of the balance sheet. 
+9] Honorarium: It is the payment made to any person for giving lectures or to 
+reimburse any expenses, such amount will be entered in the receipt and payments 
+account and in the income and expenditure account.
+
+Format 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Features of Income and Expenditure Account 
+Below mentioned are the characteristic features of Income and Expenditure 
+Account : 
+ 
+ Income and expenditure account
+*****************************************
+
+ure 
+Account : 
+ 
+ Income and expenditure account presented by non-trading entities are much 
+like the profit and loss a/c presented by trading entities. 
+ It is prepared by stringently following the fundamentals of the double-entry 
+system of bookkeeping or accounting.
+
+ It is always prepared during the end of the period which normally comprises 
+of 1 year. 
+ It decides the surplus or deficit of income over expends of the non-trading 
+entities for the particular year. 
+ The surplus or defi
+*****************************************
+
+es for the particular year. 
+ The surplus or deficit from the income and expenditure account is moved to 
+the capital fund a/c. 
+ The Income and expenditure account of only revenue nature are 
+incorporated in this account. Any income and expenditure of capital nature 
+are not comprehended. 
+ It is prepared by accountants chosen by the enterprise’s management and is 
+audited by an independent auditor. 
+ It does not begin with the opening balance, and it follows back the incomes 
+received and 
+*****************************************
+
+ce, and it follows back the incomes 
+received and expenditures incurred by the non-trading entities during the 
+financial year. 
+ The accumulated or accrual concept of accounting is rigidly pursued when it 
+is prepared.
+
+Format of Income and Expenditure
+
+INCOME AND EXPENDITURE ACCOUNT
+Sor the year ended ......00
+
+To Consumable Materials By Subscriptions
+
+To Honorarium By Grants Received bladed
+To Salary and Wages (for General Purposes)
+
+To Repairs By Entrance Fees san
+To Expenses Paid on Specif
+*****************************************
+
+rs By Entrance Fees san
+To Expenses Paid on Specific Show (To the extent not capitalized)
+
+(Any cultural events) By General Donations soon
+To Entertainment Expenses By Interest on deposits nun
+To Printing and Stationery By Dividends belated
+‘To News Papers and Periodicals By Collection for Specific Show aan
+To Postage (Any Cultural events)
+
+To Upkeep of Lawns By Profit on Sale of Fixed Assets nex
+To Rent By Locker’s Rent nan
+To Municipal Taxes By Cloak Room Rent Received blalad
+To Insurance By H
+*****************************************
+
+ Cloak Room Rent Received blalad
+To Insurance By Hall Rent Received s00K
+To Loss on sale of Fixed Asset Cor
+To Depreciation on Fixed Assets
+
+To Audit Fees batalal
+To Miscellaneous Expenses beled
+To Surplus * wax
+
+(Excess of Income over Expenditure)
+
+Difference between Income and expenditure and Receipt and payment 
+account
+
+Entrance Fees
+
+Life Membership Fees
+
+Closing Balance
+
+‘Special Fund/Donations:
+
+Previous Balance (If any )
+
+Add: Receipts for the item
+during the period
+
+Add: Income earned o
+*****************************************
+
+r the item
+during the period
+
+Add: Income earned on
+fund /Donations’
+Investments
+
+Less: Expenses paid out of
+fund/Donations
+
+Net Balance
+
+Creditors for Purchases
+
+and /or supplies
+
+Cash in hand and /or Cash
+at Bank
+
+Outstanding Incomes
+Prepaid.
+
+Expenses
+Stock of Consumable Items:
+Previous Balance
+
+Add: Purchases in the current
+
+period
+
+Less: Value consumed during
+the period
+
+Previous Balance
+
+Add: Purchases in the current
+period
+
+Less: Book Value of the Asset
+
+Balance
+
+Depreciation 
+ 
+ 
+ 
+In ge
+*****************************************
+
+e of the Asset
+
+Balance
+
+Depreciation 
+ 
+ 
+ 
+In general, the term “Depreciation” means decline in the value of a fixed assets due 
+to use, passage of time or obsolescence. 
+In other words, if a business enterprise procures a machine and uses it in 
+production process then the value of machine declines with its usage. Even if the 
+machine is not used in production process, we cannot expect it to realise the same 
+sales price due to the passage of time or arrival of a new model (obsolescence). It 
+*****************************************
+
+time or arrival of a new model (obsolescence). It 
+implies that fixed assets are subject to decline in value and this decline is 
+technically referred to as depreciation. 
+ 
+ 
+Depreciation is “a measure of the wearing out, consumption or other loss of value 
+of depreciable asset arising from use, effluxion of time or obsolescence through 
+technology and market-change. Depreciation is allocated so as to charge fair 
+proportion of depreciable amount in each accounting period during the expected 
+u
+*****************************************
+
+t in each accounting period during the expected 
+useful life of the asset. 
+ 
+ 
+Examples of depreciable assets are machines, plants, furniture, buildings, 
+computers, trucks, vans, equipments, etc. Moreover, depreciation is the allocation 
+of ‘depreciable amount’, which is the “historical cost”, or other amount substituted 
+for historical cost less estimated salvage value. 
+ 
+ 
+Features of Depreciation 
+1. It is decline in the book value of fixed assets. 
+2. It includes loss of value due to effl
+*****************************************
+
+ assets. 
+2. It includes loss of value due to effluxion of time, usage or obsolescence. For 
+example, a business firm buys a machine for ` 1,00,000 on April 01, 2017. In the 
+year 2017, a new version of the machine arrives in the market. As a result, the 
+machine bought by the business firm becomes outdated. The resultant decline in 
+the value of old machine is caused by obsolescence.
+
+3. It is a continuing process. 
+4. It is an expired cost and hence must be deducted before calculating taxable 
+*****************************************
+
+hence must be deducted before calculating taxable 
+profits. 
+5. It is a non-cash expense. It does not involve any cash outflow. It is the process 
+of writing-off the capital expenditure already incurred 
+ 
+ 
+ 
+ 
+Depletion 
+ 
+ 
+ 
+The term depletion is used in the context of extraction of natural resources like 
+mines, quarries, etc. that reduces the availability of the quantity of the material or 
+asset. For example, if a business enterprise is into mining business and purchases a 
+coal mine for 
+*****************************************
+
+to mining business and purchases a 
+coal mine for ` 10,00,000. Then the value of coal mine declines with the extraction 
+of coal out of the mine. This decline in the value of mine is termed as depletion 
+ 
+ 
+Amortization 
+Amortization refers to writing-off the cost of intangible assets like patents, 
+copyright, trademarks, franchises, goodwill which have utility for a specified 
+period of time. The procedure for amortization or periodic write-off of a portion of 
+the cost of intangible assets is
+*****************************************
+
+ of a portion of 
+the cost of intangible assets is the same as that for the depreciation of fixed assets. 
+For example, if a business firm buys a patent for ` 10,00,000 and estimates that its 
+useful life will be 10 years then the business firm must write off ` 10,00,000 over 
+10 years. The amount so written- off is technically referred to as amortization.
+
+Causes of Depreciation 
+ 
+ 
+ 
+Wear and tear means deterioration, and the consequent diminution in an assets 
+value, arising from its use in 
+*****************************************
+
+tion in an assets 
+value, arising from its use in business operations for earning revenue. It reduces the 
+asset’s technical capacities to serve the purpose for, which it has been meant. 
+Another aspect of wear and tear is the physical deterioration. 
+ 
+ 
+Expiration of Legal Rights 
+Certain categories of assets lose their value after the agreement governing their use 
+in business comes to an end after the expiry of pre-determined period. Examples of 
+such assets are patents, copyrights, leases, 
+*****************************************
+
+ of 
+such assets are patents, copyrights, leases, etc. whose utility to business is 
+extinguished immediately upon the removal of legal backing to them. 
+Obsolescence 
+Obsolescence is another factor leading to depreciation of fixed assets. In ordinary 
+language, obsolescence means the fact of being “out-of-date”. Obsolescence 
+implies to an existing asset becoming out-of-date on account of the availability of 
+better type of asset. 
+ 
+ 
+It arises from such factors as: 
+• Technological changes 
+•
+*****************************************
+
+ from such factors as: 
+• Technological changes 
+• Improvements in production methods; 
+• Change in market demand for the product or service output of the asset; 
+• Legal or other description.
+
+Methods of Calculating Depreciation Amount 
+The depreciation amount to be charged for during an accounting year depends 
+upon depreciable amount and the method of allocation. For this, two methods are 
+mandated by law and enforced by professional accounting practice in India. These 
+methods are- 
+1. Strai
+*****************************************
+
+g practice in India. These 
+methods are- 
+1. Straight line method and 
+2. Written down value method. 
+Besides these two main methods there are other methods such as – annuity method, 
+depreciation fund method, insurance policy method, sum of years digit method, 
+double declining method, etc. which may be used for determining the amount of 
+depreciation. T 
+ 
+ 
+Straight Line Method 
+ 
+ 
+ 
+This is the earliest and one of the widely used methods of providing depreciation. 
+This method is based on t
+*****************************************
+
+providing depreciation. 
+This method is based on the assumption of equal usage of the asset over its entire 
+useful life. It is called straight line for a reason that if the amount of depreciation 
+and corresponding time period is plotted on a graph, it will result in a straight line 
+It is also called fixed installment method because the amount of depreciation 
+remains constant from year to year over the useful life of the asset. According to 
+this method, a fixed and an equal amount is charged
+*****************************************
+
+his method, a fixed and an equal amount is charged as depreciation in every 
+accounting period during the lifetime of an asset. The amount annually charged as 
+depreciation is such that it reduces the original cost of the asset to its scrap value, 
+at the end of its useful life. This method is also known as fixed percentage on 
+original cost method because same percentage of the original cost.
+
+Straight-Line Depreciation
+
+Purchase EOYI Eoy2 EOY3 EOY4 EOY5
+Time Period
+
+The consistent annual depre
+*****************************************
+
+EOY4 EOY5
+Time Period
+
+The consistent annual depreciation charges step down the carrying value of an asset over the course ofits useful life. The line begins with the all-in purchase price
+and ends at the estimated salvage value.
+
+Advantages of Straight Line Method 
+ 
+ 
+ 
+1. It is very simple, easy to understand and apply. Simplicity makes it a popular 
+method in practice; 
+2. Asset can be depreciated upto the net scrap value or zero value. Therefore, this 
+method makes it possible to distribute
+*****************************************
+
+fore, this 
+method makes it possible to distribute full depreciable cost over useful life of the 
+asset; 
+3. Every year, same amount is charged as depreciation in profit and loss account. 
+This makes comparison of profits for different years easy; 
+4. This method is suitable for those assets whose useful life can be estimated 
+accurately and where the use of the asset is consistent from year to year such as 
+leasehold buildings. 
+ 
+ 
+Limitations of Straight Line Method 
+1. This method is based o
+*****************************************
+
+of Straight Line Method 
+1. This method is based on the faulty assumption of same amount of the utility of 
+an asset in different accounting years; 
+2. With the passage of time, work efficiency of the asset decreases and repair and 
+maintenance expense increases. Hence, under this method, the total amount 
+charged against profit on account of depreciation and repair taken together, will not 
+be uniform throughout the life of the asset, rather it will keep on increasing from 
+year to year.
+
+Writt
+*****************************************
+
+will keep on increasing from 
+year to year.
+
+Written Down Value Method 
+Under this method, depreciation is charged on the book value of the asset. Since 
+book value keeps on reducing by the annual charge of depreciation, it is also 
+known as ‘reducing balance method’. This method involves the application of a 
+pre-determined proportion/percentage of the book value of the asset at the 
+beginning of every accounting period, so as to calculate the amount of 
+depreciation. The amount of depreciation
+*****************************************
+
+mount of 
+depreciation. The amount of depreciation reduces year after year. 
+ 
+ 
+ 
+ 
+ 
+ 
+Advantages of Written Down Value Method 
+1. This method is based on a more realistic assumption that the benefits from asset 
+go on diminishing (reducing) with the passage of time. Hence, it calls for proper 
+allocation of cost because higher depreciation is charged in earlier years when 
+asset’s utility is higher as compared to later years when it becomes less effective. 
+2. It results into almost equal bur
+*****************************************
+
+ss effective. 
+2. It results into almost equal burden of depreciation and repair expenses taken 
+together every year on profit and loss account; 
+3. Income Tax Act accept this method for tax purposes; 
+4. As a large portion of cost is written-off in earlier years, loss due to obsolescence 
+gets reduced;
+
+5. This method is suitable for fixed assets which last for long and which require 
+increased repair and maintenance expenses with passage of time. It can also be 
+used where obsolescence rate is
+*****************************************
+
+e. It can also be 
+used where obsolescence rate is high. 
+ 
+ 
+Limitations of Written Down Value Method 
+1. As depreciation is calculated at fixed percentage of written down value, 
+depreciable cost of the asset cannot be fully written-off. The value of the asset can 
+never be zero; 
+2. It is difficult to ascertain a suitable rate of depreciation.
+
+Difference between SLM and WDV 
+ 
+ 
+ 
+Provisions and Reserve 
+There are certain expenses/losses which are related to the current accounting 
+period bu
+*****************************************
+
+h are related to the current accounting 
+period but amount of which is not known with certainty because they are not yet 
+incurred. It is necessary to make provision for such items for ascertaining true net 
+profit. . 
+For example, a trader who sells on credit basis knows that some of the debtors of 
+the current period would default and would not pay or would pay only partially. It 
+is necessary to take into account such an expected loss while calculating true and
+
+fair profit/loss according to 
+*****************************************
+
+lculating true and
+
+fair profit/loss according to the principle of Prudence or Conservatism. Therefore, 
+the trader creates a Provision for Doubtful Debts to take care of expected loss at 
+the time of realisation from debtors. 
+In a similar way, Provision for repairs and renewals may also be created to 
+provide for expected repair and renewal of the fixed assets. 
+ 
+ 
+Examples of provisions are : 
+Provision for depreciation; 
+Provision for bad and doubtful debts; 
+Provision for taxation; 
+Provis
+*****************************************
+
+d doubtful debts; 
+Provision for taxation; 
+Provision for discount on debtors; and 
+Provision for repairs and renewals. 
+ 
+Reserves 
+A part of the profit may be set aside and retained in the business to provide for 
+certain future needs like growth and expansion or to meet future contingencies 
+such as workmen compensation. Unlike provisions, reserves are the appropriations 
+of profit to strengthen the financial position of the business. Reserve is not a charge 
+against profit as it is not meant
+*****************************************
+
+is not a charge 
+against profit as it is not meant to cover any known liability or expected loss in 
+future. However, retention of profits in the form of reserves reduces the amount of 
+profits available for distribution among the owners of the business. It is shown 
+under the head Reserves and Surpluses on the liabilities side of the balance sheet 
+after capital. 
+ 
+ 
+.Examples of reserves are: 
+General reserve; 
+Workmen compensation fund;
+
+Investment fluctuation fund; 
+Capital reserve; 
+Divide
+*****************************************
+
+stment fluctuation fund; 
+Capital reserve; 
+Dividend equalisation reserve; 
+Reserve for redemption of debenture. 
+ 
+Types of Reserves 
+ 
+ 
+ 
+1. General reserve : When the purpose for which reserve is created is not 
+specified, it is called General Reserve. It is also termed as free reserve because the 
+management can freely utilise it for any purpose. General reserve strengthens the 
+financial position of the business. 
+2. Specific reserve : Specific reserve is the reserve, which is created for 
+*****************************************
+
+ific reserve is the reserve, which is created for some 
+specific purpose and can be utilised only for that purpose. Examples of specific 
+reserves are given below : 
+(i) Dividend equalisation reserve: This reserve is created to stabilise or maintain 
+dividend rate. In the year of high profit, amount is transferred to Dividend 
+Equalisation reserve. In the year of low profit, this reserve amount is used to 
+maintain the rate of dividend. 
+(ii) Workmen compensation fund: It is created to provide f
+*****************************************
+
+kmen compensation fund: It is created to provide for claims of the 
+workers due to accident, etc. 
+(iii) Investment fluctuation fund: It is created to make for decline in the value of 
+investment due to market fluctuations. 
+(iv) Debenture redemption reserve: It is created to provide funds for redemption 
+of debentures.
+
+Reserves are also classified as revenue and capital reserves according to the nature 
+of the profit out of which they are created 
+(a) Revenue reserves : Revenue reserves are cr
+*****************************************
+
+ed 
+(a) Revenue reserves : Revenue reserves are created from revenue profits which 
+arise out of the normal operating activities of the business and are otherwise freely 
+available for distribution as dividend. Examples of revenue reserves are: 
+ 
+General reserve; 
+Workmen compensation fund; 
+Investment fluctuation fund; 
+Dividend equalisation reserve; 
+Debenture redemption reserve; 
+ 
+(b) Capital reserves: Capital reserves are created out of capital profits which do 
+not arise from the normal o
+*****************************************
+
+ital profits which do 
+not arise from the normal operating activities. Such reserves are not available for 
+distribution as dividend. These reserves can be used for writing off capital losses or 
+issue of bonus shares in case of a company. Examples of capital profits, which are 
+treated as capital reserves, whether transferred as such or not, are : 
+Premium on issue of shares or debenture 
+.Profit on sale of fixed assets. 
+Profit on redemption of debentures. 
+Profit on revaluation of fixed asset
+*****************************************
+
+ debentures. 
+Profit on revaluation of fixed asset & liabilities. 
+Profits prior to incorporation 
+Profit on reissue of forfeited shares
+
+Importance of Reserves 
+A business firm may consider it proper to set up some mechanism to protect itself 
+from the consequences of unknown expenses and losses, it may be required to bear 
+in future. It may also regard it as more appropriate in certain cases to reduce the 
+amount that can be drawn by the proprietors as profit in order to conserve business 
+res
+*****************************************
+
+etors as profit in order to conserve business 
+resource to meet certain significant demands in future. An example of such a 
+demand is the much needed expansion in the scale of business operations 
+ 
+ 
+Meeting a future contingency 
+Strengthening the general financial position of the business; 
+Redeeming a long-term liability like debentures, etc 
+ 
+Secret Reserve 
+Secret reserve is a reserve which does not appear in the balance sheet. It may also 
+help to reduce the disclosed profits and also th
+*****************************************
+
+ 
+help to reduce the disclosed profits and also the tax liability. The secret reserve can 
+be merged with the profits during the lean periods to show improved profits. 
+Management may resort to creation of secret reserve by charging higher 
+depreciation than required. It is termed as ‘Secret Reserve’, as it is not known to 
+outside stakeholders. Secret reserve can also be created by way of : 
+Undervaluation of inventories/stock 
+Charging capital expenditure to profit and loss account 
+Making exc
+*****************************************
+
+expenditure to profit and loss account 
+Making excessive provision for doubtful debts 
+Showing contingent liabilities as actual liabilities
+
+Difference between Reserve and Provision 
+ 
+ 
+ 
+The points of difference between reserve and provision are explained below: 
+1. Basic nature: A provision is a charge against profit whereas reserve is an 
+appropriation of profit. Hence, net profit cannot be calculated unless all provisions 
+have been debited to profit and loss account, while a reserve is cre
+*****************************************
+
+to profit and loss account, while a reserve is created after the 
+calculation of net profit.
+
+2. Purpose: Provision is made for a known liability or expense pertaining to 
+current accounting period, the amount of which is not certain. On the other hand 
+reserve is created for strengthening the financial position of the business. Some 
+reserves are also mandatory under the law. 
+3. Presentation in balance sheet: Provision is shown either (i) by way of 
+deduction from the item on the asset side fo
+*****************************************
+
+y of 
+deduction from the item on the asset side for which it is created, or (ii) on the 
+liabilities side along with current liabilities. On the other hand, reserve is shown on 
+the liabilities side after capital. 
+4. Effect on taxable profits : Provision is deducted before calculating taxable 
+profits. Hence, it reduces taxable profits. A reserve is created from profit after tax 
+and therefore it has no effect on taxable profit. 
+5. Element of compulsion : Creation of provision is necessary to 
+*****************************************
+
+ompulsion : Creation of provision is necessary to ascertain true 
+and fair profit or loss in compliance with ‘Prudence’ or ‘Conservatism’ concept. It 
+has to be made even if there are no profits. Whereas creation of a reserve is 
+generally at the discretion of the management. However, in certain cases law has 
+stipulated for the creation of specific reserves such as Debenture Redemption 
+Reserve. Reserve cannot be created unless there are profits. 
+6. Use for the payment of dividend : Provision 
+*****************************************
+
+. 
+6. Use for the payment of dividend : Provision cannot be used for distribution as 
+dividends while general reserve can be used for dividend distribution. 
+ 
+Accounting Process  
+ 
+Accounting is a process that helps in recording the financial transactions which are necessary for 
+the business. This process includes summarizing, analyzing and reporting the transactions to 
+give an overview to the agencies, regulators and tax collection entities. The financial 
+statements that are used in accoun
+*****************************************
+
+ The financial 
+statements that are used in accounting are in a concise summary format. Financial transactions 
+which occurred over an accounting period summarizes the company's operations, the financial 
+position and also the cash flows. 
+ 
+Accounting Process Steps 
+ 
+The accounting is processed into three separate types of transactions which were used to record the 
+business transactions. The information is then recorded into financial statements. The transactions are: 
+The First Step: to ensu
+*****************************************
+
+ts. The transactions are: 
+The First Step: to ensure that the entries are reversed from the previous period. 
+The Second Step: comprises the steps which are needed to record the individual business transactions 
+in the accounting records.
+
+The Third Step: is the period-end processing that is required to close the books and produce the 
+financial statements. 
+ 
+First Step 
+Is to verify that all the transactions are designated as reversing entries in the preceding periods which 
+have actually been
+*****************************************
+
+in the preceding periods which 
+have actually been reversed. Doing this will ensure that the transactions are not recorded twice in the 
+same period. These transactions are generally tagged as being the reversing entries in the accounting 
+software. 
+ 
+Second Step 
+The second step consists of further four steps: 
+Identifying the transaction.  
+Preparing the document.  
+Identifying the accounts. 
+Recording the transaction 
+The above-mentioned four steps are part of an accounting process that is u
+*****************************************
+
+ steps are part of an accounting process that is used to record the individual 
+business transactions in the accounting records. 
+ 
+Third Step 
+In this last step, the final recording is done: 
+Prepare Trial Balance - The trial balance lists the balance left in all the accounts. The total of all the 
+debit in the trial balance equals the total of all the credit, while in contrast to this, there is an error in the 
+entry of the original transactions which must be researched and corrected. 
+Adjust 
+*****************************************
+
+s which must be researched and corrected. 
+Adjust the Trial Balance - This may be required to adjust the trial balance, correct the errors or create 
+the allowances. 
+Prepare an Adjusted Trial Balance - This is an original trial balance, plus or minus and other such 
+adjustments are to be subsequently made. 
+Prepare Financial Statements - The financial statements are then adjusted from the trial balance. The 
+asset, liability, and shareholders' equity items are recorded in the balance sheet.  
+C
+*****************************************
+
+quity items are recorded in the balance sheet.  
+Close the Period - For closing the period, the shifting of the balances is done in the revenue and 
+expense accounts into the retained earning account. 
+ 
+Book Keeping 
+Bookkeeping is the process of systematic recording and classification of financial transactions of 
+an organisation.
+
+Difference between book keeping and Accounting 
+ 
+ 
+ 
+Management Accounting Definition 
+Management accounting also is known as managerial accounting and can be defi
+*****************************************
+
+ is known as managerial accounting and can be defined as a process 
+of providing financial information and resources to the managers in decision making. Management 
+accounting is only used by the internal team of the organization, and this is the only thing which 
+makes it different from financial accounting. 
+Advantages and Objectives of Management Accounting 
+ 
+1. Decision Making
+
+2. Planning 
+3. Controlling business operations 
+4. Organizing 
+5. Understanding financial data 
+6. Identifying bu
+*****************************************
+
+5. Understanding financial data 
+6. Identifying business problem areas 
+7. Strategic Management 
+ 
+Difference between Management Accounting and Financial Accounting
+
+Advantages of financial accounting 
+ 
+The following are some of the advantages of financial accounting. 
+1. Helps maintain records 
+Companies are required to keep track of all transactions made for commercial purposes. 
+Financial accounting helps maintain proper books of accounts and systematically documents all 
+financial transacti
+*****************************************
+
+ systematically documents all 
+financial transactions of the business. 
+2. Prevents fraud 
+Financial accounting plays a significant role in the prevention and identification of fraud and 
+errors. It fairly records all financial data, which is used for analysis. This data, in turn, helps 
+decrease the possibility of fraud or inaccuracy. These records can act as evidence in a court of 
+law in case of fraud. 
+3. Access the true financial situation  
+Financial accounting provides all necessary data 
+*****************************************
+
+
+Financial accounting provides all necessary data to owners, creditors, and stakeholders, helping 
+them determine the true standing of the company.  
+4. Project growth 
+Financial accounting provides comprehensive information on all cash flows in a firm. This can 
+help make future growth projections. 
+ 
+ 
+Disadvantages/Limitation of financial accounting 
+Below mentioned are some limitations of financial accounting: 
+1. Only financial aspects are recorded 
+The fundamental problem of financial acco
+*****************************************
+
+ecorded 
+The fundamental problem of financial accounting is that it ignores non-financial factors such as 
+market rivalry, economic conditions, political environment, and so on. All of these elements 
+have a significant impact on how businesses operate. 
+2. Provides inadequate information 
+Financial accounting does not provide specific information about departments, products, or 
+other organisational activities. Separate statistics for individual activities, which may be required 
+by management 
+*****************************************
+
+ activities, which may be required 
+by management for decision-making, are not accounted for by financial accounting. 
+3. There is no cost-cutting method
+
+It plays no function in controlling the organisation’s costs or expenses. This is because financial 
+accounting offers cost data after the accounting period, which means they have already been 
+incurred. It also does not monitor for material waste, losses, or misappropriation. 
+4. Historical cost method 
+Financial accounting does not take into
+*****************************************
+
+st method 
+Financial accounting does not take into account price variations that occur from time to time. It 
+keeps track of the historical or real cost of asset acquisition. But an asset’s worth changes over 
+time and does not remain constant. In this sense, financial accounting may present erroneous 
+information.
+*****************************************
+
