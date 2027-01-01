@@ -8,3 +8,7 @@ A Large Language Model is an AI model trained on large amounts of text and other
 
 source for llm engineer roadmap
 https://santoshhariharan.com/llm-engineer-roadmap/
+
+chunking ------------------------------
+method: recursive spliter - takes characters based on that split the texts such as separators = ("\n\n", "\n", ". ", "? ", "! ", "; ", " ")
+rate: best to split become it doesn't breaks the mean of the sentences.

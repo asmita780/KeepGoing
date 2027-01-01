@@ -1,6 +1,6 @@
 # first step 
 
-# converting pdf into text
+# converting pdf into digital text(list of dic)
 from pdf2image import convert_from_path  #convert row pdf bytes into pillow image
 from pypdf import PdfReader  #To open pdf and read selected digital text 
 import pytesseract  #pass the images to tesseract OCR engine and return recognizsd text
@@ -49,7 +49,7 @@ if __name__ == "__main__":
     
     extracted = get_text_from_pdf(pdf_path)
     full_document_text = "\n\n".join(p["text"] for p in extracted if p["text"])
-    print("total characters ready for chunking(llm)", len(extracted))
+    print("total pages ready for chunking(llm)", len(extracted))
     print(full_document_text)
     
 
